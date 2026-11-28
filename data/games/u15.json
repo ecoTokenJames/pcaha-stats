@@ -8047,10 +8047,10 @@
       "homeTeamName": "TRI CITIES FEMALE IHA U15 C3",
       "awayTeamId": 223852,
       "awayTeamName": "LANGLEY GIRLS IHA U15 C2",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 1,
+      "awayScore": 3,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Poirier Sport & Leisure Complex 2"
     },
     {
@@ -8064,10 +8064,10 @@
       "homeTeamName": "RICHMOND RAVENS U15 C1",
       "awayTeamId": 177671,
       "awayTeamName": "LANGLEY GIRLS IHA U15 C1",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 0,
+      "awayScore": 2,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Richmond Ice Centre Igloo"
     },
     {
@@ -8081,10 +8081,10 @@
       "homeTeamName": "SURREY FEMALE HA U15 C2",
       "awayTeamId": 177665,
       "awayTeamName": "SURREY FEMALE HA U15 C1",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 2,
+      "awayScore": 2,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Surrey Sport & Leisure Centre Arena 3"
     },
     {
@@ -8098,10 +8098,10 @@
       "homeTeamName": "NORTH SHORE FEMALE IHA U15 C1",
       "awayTeamId": 177661,
       "awayTeamName": "TRI CITIES FEMALE IHA U15 C1",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 3,
+      "awayScore": 4,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Canlan Ice Sports North Shore 2 Blue"
     },
     {
@@ -11468,10 +11468,10 @@
       "homeTeamName": "PORT MOODY AHA U15 C1",
       "awayTeamId": 178587,
       "awayTeamName": "PORT MOODY AHA U15 C2",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 4,
+      "awayScore": 3,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Port Moody Recreation Complex 1"
     },
     {
@@ -24172,10 +24172,10 @@
       "homeTeamName": "RICHMOND JETS MHA U15 C4",
       "awayTeamId": 178596,
       "awayTeamName": "NEW WESTMINSTER MHA U15 C1",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 1,
+      "awayScore": 1,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Richmond Ice Centre Garage"
     },
     {
@@ -24189,10 +24189,10 @@
       "homeTeamName": "BURNABY MHA U15 C2",
       "awayTeamId": 178563,
       "awayTeamName": "VANCOUVER THUNDERBIRD MHA U15 C4",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 1,
+      "awayScore": 2,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Rosemary Brown Recreation Centre B"
     },
     {
@@ -30026,10 +30026,10 @@
       "homeTeamName": "SOUTH DELTA MHA (2) U15 A1 TIER 2 STORM",
       "awayTeamId": 177800,
       "awayTeamName": "SURREY MHA (2) U15 A1 TIER 2 THUNDER",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 6,
+      "awayScore": 3,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Ladner Leisure Centre"
     },
     {
@@ -30043,10 +30043,10 @@
       "homeTeamName": "LANGLEY MHA (1) U15 A3 TIER 3 EAGLES",
       "awayTeamId": 177794,
       "awayTeamName": "VANCOUVER MHA (2) U15 A2 TIER 3",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 2,
+      "awayScore": 3,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Langley Sportsplex 3"
     },
     {
@@ -30060,10 +30060,10 @@
       "homeTeamName": "NORTH VANCOUVER MHA (1) U15 A1 TIER 1",
       "awayTeamId": 177789,
       "awayTeamName": "VANCOUVER MHA (2) U15 A1 TIER 2",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 1,
+      "awayScore": 3,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Canlan Ice Sports North Shore 1 Red"
     },
     {

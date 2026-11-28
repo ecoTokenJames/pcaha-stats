@@ -5264,10 +5264,10 @@
       "homeTeamName": "SEMIAHMOO MHA U9 C1",
       "awayTeamId": 178017,
       "awayTeamName": "SURREY MHA U9 C1 SY1",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 0,
+      "awayScore": 0,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Centennial Arena Centennial"
     },
     {
@@ -5281,10 +5281,10 @@
       "homeTeamName": "NORTH DELTA MHA U9 C3 Minor",
       "awayTeamId": 177982,
       "awayTeamName": "LANGLEY MHA U9 C2",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 3,
+      "awayScore": 4,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "North Delta Recreation Centre Main Rink (NDRC)"
     },
     {
@@ -5315,10 +5315,10 @@
       "homeTeamName": "SEMIAHMOO MHA U9 C3",
       "awayTeamId": 178022,
       "awayTeamName": "SOUTH DELTA MHA U9 C7",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 0,
+      "awayScore": 0,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Centennial Arena Centennial"
     }
   ],
@@ -11392,10 +11392,10 @@
       "homeTeamName": "SURREY FEMALE HA U9 C3",
       "awayTeamId": 177568,
       "awayTeamName": "NORTH SHORE FEMALE IHA U9 C1",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 0,
+      "awayScore": 0,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Surrey Sport & Leisure Centre Arena 1"
     },
     {
@@ -11409,10 +11409,10 @@
       "homeTeamName": "TRI CITIES FEMALE IHA U9 C2",
       "awayTeamId": 177549,
       "awayTeamName": "VANCOUVER FEMALE IHA U9 C1",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 0,
+      "awayScore": 0,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Surrey Sport & Leisure Centre Arena 3"
     },
     {
@@ -11426,10 +11426,10 @@
       "homeTeamName": "VANCOUVER FEMALE IHA U9 C2",
       "awayTeamId": 177565,
       "awayTeamName": "SURREY FEMALE HA U9 C1",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 0,
+      "awayScore": 0,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Surrey Sport & Leisure Centre Arena 2"
     },
     {
@@ -11443,10 +11443,10 @@
       "homeTeamName": "LANGLEY GIRLS IHA U9 C2",
       "awayTeamId": 177564,
       "awayTeamName": "TRI CITIES FEMALE IHA U9 C3",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 0,
+      "awayScore": 0,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Surrey Sport & Leisure Centre Arena 1"
     },
     {
@@ -11494,10 +11494,10 @@
       "homeTeamName": "LANGLEY GIRLS IHA U9 C3",
       "awayTeamId": 177550,
       "awayTeamName": "ABBOTSFORD FEMALE HA U9 C1",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 0,
+      "awayScore": 0,
       "decidedBy": null,
-      "status": "awaiting",
+      "status": "final",
       "arena": "Surrey Sport & Leisure Centre Arena 3"
     }
   ],
@@ -12658,7 +12658,7 @@
       "awayScore": null,
       "decidedBy": null,
       "status": "scheduled",
-      "arena": "Richmond Ice Centre Garage"
+      "arena": "Richmond Ice Centre Coliseum"
     },
     {
       "id": 1041757,
@@ -13338,7 +13338,7 @@
       "awayScore": null,
       "decidedBy": null,
       "status": "scheduled",
-      "arena": "Richmond Ice Centre Garage"
+      "arena": "Richmond Ice Centre Coliseum"
     },
     {
       "id": 1041916,
@@ -13899,7 +13899,7 @@
       "awayScore": null,
       "decidedBy": null,
       "status": "scheduled",
-      "arena": "Richmond Ice Centre Garage"
+      "arena": "Richmond Ice Centre Coliseum"
     },
     {
       "id": 1041925,
@@ -14256,7 +14256,7 @@
       "awayScore": null,
       "decidedBy": null,
       "status": "scheduled",
-      "arena": "Richmond Ice Centre Garage"
+      "arena": "Richmond Ice Centre Coliseum"
     },
     {
       "id": 1041788,
@@ -14273,7 +14273,7 @@
       "awayScore": null,
       "decidedBy": null,
       "status": "scheduled",
-      "arena": "Richmond Ice Centre Garage"
+      "arena": "Richmond Ice Centre Coliseum"
     },
     {
       "id": 1041790,
@@ -14902,7 +14902,7 @@
       "awayScore": null,
       "decidedBy": null,
       "status": "scheduled",
-      "arena": "Richmond Ice Centre Garage"
+      "arena": "Richmond Ice Centre Coliseum"
     },
     {
       "id": 1041734,
@@ -14919,7 +14919,7 @@
       "awayScore": null,
       "decidedBy": null,
       "status": "scheduled",
-      "arena": "Richmond Ice Centre Garage"
+      "arena": "Richmond Ice Centre Coliseum"
     },
     {
       "id": 1041742,
@@ -15344,7 +15344,7 @@
       "awayScore": null,
       "decidedBy": null,
       "status": "scheduled",
-      "arena": "Richmond Ice Centre Garage"
+      "arena": "Richmond Ice Centre Coliseum"
     },
     {
       "id": 1041868,
@@ -15667,7 +15667,7 @@
       "awayScore": null,
       "decidedBy": null,
       "status": "scheduled",
-      "arena": "Richmond Ice Centre Garage"
+      "arena": "Richmond Ice Centre Coliseum"
     },
     {
       "id": 1041726,
@@ -15684,7 +15684,7 @@
       "awayScore": null,
       "decidedBy": null,
       "status": "scheduled",
-      "arena": "Richmond Ice Centre Garage"
+      "arena": "Richmond Ice Centre Coliseum"
     },
     {
       "id": 1041740,

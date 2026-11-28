@@ -9203,10 +9203,10 @@
       "homeTeamName": "TRI CITIES FEMALE IHA U11 C5",
       "awayTeamId": 177616,
       "awayTeamName": "TRI CITIES FEMALE IHA U11 C4",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 2,
+      "awayScore": 5,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Port Coquitlam Community Centre Arena 2"
     },
     {
@@ -21705,10 +21705,10 @@
       "homeTeamName": "ARBUTUS CLUB U11 C1",
       "awayTeamId": 177700,
       "awayTeamName": "RICHMOND JETS MHA U11 C5",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 8,
+      "awayScore": 3,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Arbutus Club Ice Rink"
     },
     {
@@ -21722,10 +21722,10 @@
       "homeTeamName": "RICHMOND JETS MHA U11 C1",
       "awayTeamId": 177702,
       "awayTeamName": "RICHMOND JETS MHA U11 C4",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 3,
+      "awayScore": 2,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Richmond Ice Centre Coliseum"
     },
     {
@@ -25296,10 +25296,10 @@
       "homeTeamName": "SURREY MHA U11 A1 THUNDER",
       "awayTeamId": 178246,
       "awayTeamName": "LANGLEY MHA U11 A3 EAGLES",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 8,
+      "awayScore": 2,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "North Surrey Sport & Ice Complex Rink #3"
     },
     {
@@ -25313,10 +25313,10 @@
       "homeTeamName": "RIDGE MEADOWS MHA U11 A4-WHITE",
       "awayTeamId": 178238,
       "awayTeamName": "SEMIAHMOO MHA U11 A5",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 1,
+      "awayScore": 8,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Pitt Meadows Arena Complex Chrysler Gold"
     },
     {
@@ -25330,10 +25330,10 @@
       "homeTeamName": "HOLLYBURN MHA U11 A1",
       "awayTeamId": 178263,
       "awayTeamName": "SOUTH DELTA MHA U11 A1 STORM",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 4,
+      "awayScore": 1,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Hollyburn Country Club Main Ice"
     },
     {
@@ -25347,10 +25347,10 @@
       "homeTeamName": "PORT MOODY AHA U11 A2",
       "awayTeamId": 178307,
       "awayTeamName": "ABBOTSFORD MHA U11 A3 HAWKS",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 5,
+      "awayScore": 2,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Port Moody Recreation Complex 1"
     },
     {
@@ -25364,10 +25364,10 @@
       "homeTeamName": "BURNABY WINTER CLUB U11 A4",
       "awayTeamId": 178241,
       "awayTeamName": "RICHMOND JETS MHA U11 A4",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 0,
+      "awayScore": 5,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Burnaby Winter Club Main"
     },
     {
@@ -30801,10 +30801,10 @@
       "homeTeamName": "ABBOTSFORD FEMALE HA U11 C2",
       "awayTeamId": 176501,
       "awayTeamName": "CAPITAL REGION FEMALE MHA U11 C4 - VICTORIA REIGN",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 2,
+      "awayScore": 4,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Matsqui Recreation Centre"
     },
     {
