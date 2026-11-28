@@ -2702,7 +2702,7 @@
       "homeScore": null,
       "awayScore": null,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "awaiting",
       "arena": "North Surrey Sport & Ice Complex Rink #2"
     },
     {
@@ -2719,7 +2719,7 @@
       "homeScore": null,
       "awayScore": null,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "awaiting",
       "arena": "The Arenas at LEC 2"
     },
     {
@@ -2736,7 +2736,7 @@
       "homeScore": null,
       "awayScore": null,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "awaiting",
       "arena": "Cloverdale Sport & Ice Complex 1-Blue"
     },
     {
@@ -2753,7 +2753,7 @@
       "homeScore": null,
       "awayScore": null,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "awaiting",
       "arena": "South Delta Recreation Centre Main Rink (SDRC)"
     },
     {
@@ -2767,10 +2767,10 @@
       "homeTeamName": "CLOVERDALE MHA U11 C2",
       "awayTeamId": 177698,
       "awayTeamName": "LANGLEY MHA U11 C4",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 8,
+      "awayScore": 3,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Cloverdale Sport & Ice Complex 2-Red"
     },
     {
@@ -4299,10 +4299,10 @@
       "homeTeamName": "ABBOTSFORD MHA U11 C4",
       "awayTeamId": 177759,
       "awayTeamName": "CHILLIWACK MHA U11 C3",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 8,
+      "awayScore": 2,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Summit Centre West Rink"
     },
     {
@@ -6496,10 +6496,10 @@
       "homeTeamName": "NORTH SHORE WINTER CLUB MHA FEMALE U11 A1",
       "awayTeamId": 177474,
       "awayTeamName": "BURNABY FEMALE IHA U11 A1",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 2,
+      "awayScore": 2,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "North Shore Winter Club Main Rink"
     },
     {
@@ -9155,7 +9155,7 @@
       "homeScore": null,
       "awayScore": null,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "awaiting",
       "arena": "Canlan Ice Sports North Shore 1 Red"
     },
     {
@@ -9172,7 +9172,7 @@
       "homeScore": null,
       "awayScore": null,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "awaiting",
       "arena": "Port Coquitlam Community Centre Arena 1 - Jon Baillie"
     },
     {
@@ -9186,10 +9186,10 @@
       "homeTeamName": "RICHMOND RAVENS U11 C1",
       "awayTeamId": 177605,
       "awayTeamName": "BURNABY FEMALE IHA U11 C1",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 2,
+      "awayScore": 1,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Richmond Ice Centre Pond"
     },
     {
@@ -10861,6 +10861,23 @@
       "arena": "Pitt Meadows Arena Complex Ram Red"
     },
     {
+      "id": 968709,
+      "number": "U11L5070",
+      "date": "2026-12-05",
+      "startTime": "2026-12-06T00:30:00.000Z",
+      "groupId": null,
+      "groupName": null,
+      "homeTeamId": 177740,
+      "homeTeamName": "PORT COQUITLAM MHA U11 C3",
+      "awayTeamId": 177677,
+      "awayTeamName": "RIDGE MEADOWS MHA U11 C8",
+      "homeScore": null,
+      "awayScore": null,
+      "decidedBy": null,
+      "status": "scheduled",
+      "arena": "Port Coquitlam Community Centre Arena 2"
+    },
+    {
       "id": 968708,
       "number": "U11L5072",
       "date": "2026-12-05",
@@ -10893,23 +10910,6 @@
       "decidedBy": null,
       "status": "scheduled",
       "arena": "Pitt Meadows Arena Complex Ram Red"
-    },
-    {
-      "id": 968709,
-      "number": "U11L5070",
-      "date": "2026-12-05",
-      "startTime": "2026-12-05T16:30:00.000Z",
-      "groupId": null,
-      "groupName": null,
-      "homeTeamId": 177740,
-      "homeTeamName": "PORT COQUITLAM MHA U11 C3",
-      "awayTeamId": 177677,
-      "awayTeamName": "RIDGE MEADOWS MHA U11 C8",
-      "homeScore": null,
-      "awayScore": null,
-      "decidedBy": null,
-      "status": "scheduled",
-      "arena": "Port Coquitlam Community Centre Arena 1 - Jon Baillie"
     },
     {
       "id": 968714,
@@ -16811,7 +16811,7 @@
       "homeScore": null,
       "awayScore": null,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "awaiting",
       "arena": "Canlan Ice Sports North Shore 2 Blue"
     },
     {
@@ -16825,10 +16825,10 @@
       "homeTeamName": "SQUAMISH MHA U11 C1",
       "awayTeamId": 177706,
       "awayTeamName": "WHISTLER MHA U11 C1 WINTERHAWKS",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 2,
+      "awayScore": 3,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Brennan Park Arena"
     },
     {
@@ -16842,10 +16842,10 @@
       "homeTeamName": "NORTH VANCOUVER MHA U11 C2",
       "awayTeamId": 177719,
       "awayTeamName": "SUNSHINE COAST MHA U11 C1",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 8,
+      "awayScore": 3,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Canlan Ice Sports North Shore 3 Green"
     },
     {
@@ -16859,10 +16859,10 @@
       "homeTeamName": "WHISTLER MHA U11 C2 WINTERHAWKS",
       "awayTeamId": 177743,
       "awayTeamName": "NORTH SHORE WINTER CLUB MHA U11 C1",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 8,
+      "awayScore": 6,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Meadow Park Sports Centre"
     },
     {
@@ -21688,10 +21688,10 @@
       "homeTeamName": "VANCOUVER THUNDERBIRD MHA U11 C5",
       "awayTeamId": 215421,
       "awayTeamName": "VANCOUVER MHA U11 C6",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 8,
+      "awayScore": 2,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "UBC C Protrans Arena"
     },
     {
@@ -22802,23 +22802,6 @@
       "decidedBy": null,
       "status": "scheduled",
       "arena": "Canlan Ice Sports North Shore 1 Red"
-    },
-    {
-      "id": 1023241,
-      "number": "U11L2823",
-      "date": "2026-12-20",
-      "startTime": "2026-12-20T18:00:00.000Z",
-      "groupId": 6992,
-      "groupName": "GVC Flight 3",
-      "homeTeamId": 178278,
-      "homeTeamName": "NORTH SHORE WINTER CLUB MHA U11 A4",
-      "awayTeamId": 178291,
-      "awayTeamName": "BURNABY WINTER CLUB U11 A3",
-      "homeScore": null,
-      "awayScore": null,
-      "decidedBy": null,
-      "status": "scheduled",
-      "arena": "North Shore Winter Club Main Rink"
     },
     {
       "id": 1023140,
@@ -24657,6 +24640,23 @@
       "arena": "Langley Sportsplex 2"
     },
     {
+      "id": 1023241,
+      "number": "U11L2823",
+      "date": "2026-12-03",
+      "startTime": "2026-12-03T13:00:00.000Z",
+      "groupId": 6992,
+      "groupName": "GVC Flight 3",
+      "homeTeamId": 178278,
+      "homeTeamName": "NORTH SHORE WINTER CLUB MHA U11 A4",
+      "awayTeamId": 178291,
+      "awayTeamName": "BURNABY WINTER CLUB U11 A3",
+      "homeScore": null,
+      "awayScore": null,
+      "decidedBy": null,
+      "status": "scheduled",
+      "arena": "North Shore Winter Club Main Rink"
+    },
+    {
       "id": 1023209,
       "number": "U11L1220",
       "date": "2026-12-02",
@@ -25265,7 +25265,7 @@
       "homeScore": null,
       "awayScore": null,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "awaiting",
       "arena": "Planet Ice Maple Ridge 1 Cam Neely"
     },
     {
@@ -25282,7 +25282,7 @@
       "homeScore": null,
       "awayScore": null,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "awaiting",
       "arena": "Mission Leisure Centre North"
     },
     {
@@ -25704,10 +25704,10 @@
       "homeTeamName": "NORTH DELTA MHA U11 A1 SUN DEVILS",
       "awayTeamId": 178246,
       "awayTeamName": "LANGLEY MHA U11 A3 EAGLES",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 3,
+      "awayScore": 4,
       "decidedBy": null,
-      "status": "awaiting",
+      "status": "final",
       "arena": "Sungod Recreation Centre"
     },
     {
@@ -30544,10 +30544,10 @@
       "homeTeamName": "TRI CITIES FEMALE IHA U11 C2",
       "awayTeamId": 177608,
       "awayTeamName": "SURREY FEMALE HA U11 C2",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 0,
+      "awayScore": 4,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "MSA Arena"
     },
     {
@@ -30564,7 +30564,7 @@
       "homeScore": null,
       "awayScore": null,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "awaiting",
       "arena": "Matsqui Recreation Centre"
     },
     {
@@ -30578,10 +30578,10 @@
       "homeTeamName": "TRI CITIES FEMALE IHA U11 C1",
       "awayTeamId": 177604,
       "awayTeamName": "ABBOTSFORD FEMALE HA U11 C1",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 2,
+      "awayScore": 5,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "MSA Arena"
     },
     {
@@ -30767,10 +30767,10 @@
       "homeTeamName": "MEADOW RIDGE FEMALE MHA U11 C1",
       "awayTeamId": 223845,
       "awayTeamName": "ABBOTSFORD FEMALE HA U11 C2",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 5,
+      "awayScore": 1,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "MSA Arena"
     },
     {
@@ -30784,10 +30784,10 @@
       "homeTeamName": "CAPITAL REGION FEMALE MHA U11 C4 - VICTORIA REIGN",
       "awayTeamId": 223843,
       "awayTeamName": "ABBOTSFORD FEMALE HA U11 C3",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 6,
+      "awayScore": 0,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Matsqui Recreation Centre"
     },
     {

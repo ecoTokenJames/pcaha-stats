@@ -7737,10 +7737,10 @@
       "homeTeamName": "VANCOUVER FEMALE IHA U18 A1",
       "awayTeamId": 224945,
       "awayTeamName": "SEATTLE RED HAWKS 19UAA (PCAHA U18 A1)",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 2,
+      "awayScore": 1,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Killarney Community Centre 1"
     },
     {
@@ -11416,7 +11416,7 @@
       "homeScore": null,
       "awayScore": null,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "awaiting",
       "arena": "Abbotsford Recreation Centre 1"
     },
     {
@@ -25342,6 +25342,23 @@
       "arena": "Hollyburn Country Club Main Ice"
     },
     {
+      "id": 1023855,
+      "number": "U18L1940",
+      "date": "2026-12-04",
+      "startTime": "2026-12-05T04:00:00.000Z",
+      "groupId": 6979,
+      "groupName": "Flight 4",
+      "homeTeamId": 178618,
+      "homeTeamName": "SQUAMISH MHA (3) U18 TIER 4 A2",
+      "awayTeamId": 178647,
+      "awayTeamName": "RIDGE MEADOWS MHA (1) U18 A3 TIER 3",
+      "homeScore": null,
+      "awayScore": null,
+      "decidedBy": null,
+      "status": "scheduled",
+      "arena": "Brennan Park Arena"
+    },
+    {
       "id": 1023712,
       "number": "U18L1620",
       "date": "2026-12-04",
@@ -25408,23 +25425,6 @@
       "decidedBy": null,
       "status": "scheduled",
       "arena": "Arbutus Club Ice Rink"
-    },
-    {
-      "id": 1023855,
-      "number": "U18L1940",
-      "date": "2026-12-04",
-      "startTime": "2026-12-05T02:15:00.000Z",
-      "groupId": 6979,
-      "groupName": "Flight 4",
-      "homeTeamId": 178618,
-      "homeTeamName": "SQUAMISH MHA (3) U18 TIER 4 A2",
-      "awayTeamId": 178647,
-      "awayTeamName": "RIDGE MEADOWS MHA (1) U18 A3 TIER 3",
-      "homeScore": null,
-      "awayScore": null,
-      "decidedBy": null,
-      "status": "scheduled",
-      "arena": "Brennan Park Arena"
     },
     {
       "id": 1023854,
@@ -26001,7 +26001,7 @@
       "homeScore": null,
       "awayScore": null,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "awaiting",
       "arena": "Gibsons & Area Community Centre"
     },
     {
