@@ -657,10 +657,10 @@
       "homeTeamName": "DHA - U15 FEMALE",
       "awayTeamId": 215301,
       "awayTeamName": "SEATTLE RED HAWKS 14U AA (PCAHA U15 Elite)",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 8,
+      "awayScore": 2,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Planet Ice Delta Canadian "
     },
     {
@@ -6396,10 +6396,10 @@
       "homeTeamName": "LANGLEY GIRLS IHA U15 A1",
       "awayTeamId": 222412,
       "awayTeamName": "SEATTLE RED HAWKS 14U A (PCAHA U15 A2)",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 5,
+      "awayScore": 1,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Lynnwood Ice Centre 1"
     },
     {
@@ -29706,7 +29706,7 @@
       "homeScore": null,
       "awayScore": null,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "awaiting",
       "arena": "George Preston Recreation Centre Main"
     },
     {
@@ -29723,7 +29723,7 @@
       "homeScore": null,
       "awayScore": null,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "awaiting",
       "arena": "Lynnwood Ice Centre 1"
     },
     {
@@ -29737,10 +29737,10 @@
       "homeTeamName": "MISSION MHA (3) U15 A1 TIER 3",
       "awayTeamId": 177800,
       "awayTeamName": "SURREY MHA (2) U15 A1 TIER 2 THUNDER",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 1,
+      "awayScore": 3,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Mission Leisure Centre North"
     },
     {
@@ -29754,10 +29754,10 @@
       "homeTeamName": "WHISTLER MHA (4) U15 A2 TIER 4 WINTERHAWKS",
       "awayTeamId": 177826,
       "awayTeamName": "CHILLIWACK MHA (1) U15 A3 TIER 3 JR BRUINS",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 6,
+      "awayScore": 4,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Meadow Park Sports Centre"
     },
     {
@@ -30026,7 +30026,7 @@
       "homeTeamName": "SOUTH DELTA MHA (2) U15 A1 TIER 2 STORM",
       "awayTeamId": 177800,
       "awayTeamName": "SURREY MHA (2) U15 A1 TIER 2 THUNDER",
-      "homeScore": 6,
+      "homeScore": 7,
       "awayScore": 3,
       "decidedBy": null,
       "status": "final",
