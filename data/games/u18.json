@@ -2937,10 +2937,10 @@
       "homeTeamName": "CLOVERDALE MHA U18 C3",
       "awayTeamId": 177915,
       "awayTeamName": "CLOVERDALE MHA U18 C2",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 10,
+      "awayScore": 5,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Cloverdale Sport & Ice Complex 1-Blue"
     },
     {
@@ -2954,10 +2954,10 @@
       "homeTeamName": "CLOVERDALE MHA U18 C5",
       "awayTeamId": 177907,
       "awayTeamName": "NORTH DELTA MHA U18 C2",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 3,
+      "awayScore": 5,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Surrey Sport & Leisure Centre Arena 3"
     },
     {
@@ -2971,10 +2971,10 @@
       "homeTeamName": "CLOVERDALE MHA U18 C1",
       "awayTeamId": 177854,
       "awayTeamName": "LANGLEY MHA U18 C2",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 4,
+      "awayScore": 2,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Cloverdale Sport & Ice Complex 1-Blue"
     },
     {
@@ -2988,10 +2988,10 @@
       "homeTeamName": "SURREY MHA U18 C3 SY3",
       "awayTeamId": 177849,
       "awayTeamName": "LANGLEY MHA U18 C4",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 5,
+      "awayScore": 0,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "North Surrey Sport & Ice Complex Rink #1"
     },
     {
@@ -3005,10 +3005,10 @@
       "homeTeamName": "SEMIAHMOO MHA U18 C5 (SE5)",
       "awayTeamId": 177879,
       "awayTeamName": "SURREY MHA U18 C2 SY2",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 4,
+      "awayScore": 10,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Newton Arena"
     },
     {
@@ -7652,10 +7652,10 @@
       "homeTeamName": "TRI CITIES FEMALE IHA U18 A1",
       "awayTeamId": 177502,
       "awayTeamName": "NORTH SHORE FEMALE IHA U18 A1",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 1,
+      "awayScore": 0,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Poirier Sport & Leisure Complex 2"
     },
     {
@@ -7669,10 +7669,10 @@
       "homeTeamName": "SEATTLE RED HAWKS 19UAA (PCAHA U18 A1)",
       "awayTeamId": 177492,
       "awayTeamName": "BURNABY FEMALE IHA U18 A1",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 1,
+      "awayScore": 5,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Lynnwood Ice Centre 1"
     },
     {
@@ -7686,10 +7686,10 @@
       "homeTeamName": "NORTH SHORE WINTER CLUB MHA FEMALE U18 A1",
       "awayTeamId": 177498,
       "awayTeamName": "LANGLEY GIRLS IHA U18 A1",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 0,
+      "awayScore": 6,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "North Shore Winter Club Main Rink"
     },
     {
@@ -7703,10 +7703,10 @@
       "homeTeamName": "SURREY FEMALE HA U18 A2 FALCONS",
       "awayTeamId": 177500,
       "awayTeamName": "MEADOW RIDGE FEMALE MHA U18 A1",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 0,
+      "awayScore": 4,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "North Surrey Sport & Ice Complex Rink #3"
     },
     {
@@ -7720,10 +7720,10 @@
       "homeTeamName": "SURREY FEMALE HA U18 A1 FALCONS",
       "awayTeamId": 224232,
       "awayTeamName": "SEATTLE RED HAWKS 16U AA (PCAHA U18 A2)",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 4,
+      "awayScore": 0,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "North Surrey Sport & Ice Complex Rink #3"
     },
     {
@@ -11311,10 +11311,10 @@
       "homeTeamName": "SURREY FEMALE HA U18 C2",
       "awayTeamId": 223848,
       "awayTeamName": "BURNABY FEMALE IHA U18 C2",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 1,
+      "awayScore": 1,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Cloverdale Sport & Ice Complex 2-Red"
     },
     {
@@ -11328,10 +11328,10 @@
       "homeTeamName": "TRI CITIES FEMALE IHA U18 C3",
       "awayTeamId": 177576,
       "awayTeamName": "MEADOW RIDGE FEMALE MHA U18 C2",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 2,
+      "awayScore": 3,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Port Coquitlam Community Centre Arena 3"
     },
     {
@@ -11345,10 +11345,10 @@
       "homeTeamName": "MEADOW RIDGE FEMALE MHA U18 C1",
       "awayTeamId": 177569,
       "awayTeamName": "VANCOUVER FEMALE IHA U18 C4",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 4,
+      "awayScore": 4,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Pitt Meadows Arena Complex Jeep Blue"
     },
     {
@@ -11362,10 +11362,10 @@
       "homeTeamName": "LANGLEY GIRLS IHA U18 C1",
       "awayTeamId": 186647,
       "awayTeamName": "DELTA FEMALE U18",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 2,
+      "awayScore": 4,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "The Arenas at LEC 3"
     },
     {
@@ -11379,10 +11379,10 @@
       "homeTeamName": "TRI CITIES FEMALE IHA U18 C2",
       "awayTeamId": 177584,
       "awayTeamName": "VANCOUVER FEMALE IHA U18 C1",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 2,
+      "awayScore": 2,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Port Moody Recreation Complex 2"
     },
     {
@@ -11396,10 +11396,10 @@
       "homeTeamName": "VANCOUVER FEMALE IHA U18 C2",
       "awayTeamId": 215419,
       "awayTeamName": "SUNSHINE COAST MHA FEMALE U18 C2",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 1,
+      "awayScore": 2,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Trout Lake Community Centre 1"
     },
     {
@@ -11413,10 +11413,10 @@
       "homeTeamName": "ABBOTSFORD FEMALE HA U18 C1",
       "awayTeamId": 223651,
       "awayTeamName": "NORTH SHORE FEMALE IHA U18 C2",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 4,
+      "awayScore": 1,
       "decidedBy": null,
-      "status": "awaiting",
+      "status": "final",
       "arena": "Abbotsford Recreation Centre 1"
     },
     {
@@ -14050,10 +14050,10 @@
       "homeTeamName": "COQUITLAM MHA U18 C3",
       "awayTeamId": 177912,
       "awayTeamName": "COQUITLAM MHA U18 C4",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 2,
+      "awayScore": 2,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Planet Ice Coquitlam 1 Mars"
     },
     {
@@ -14067,10 +14067,10 @@
       "homeTeamName": "PORT MOODY AHA U18 C1",
       "awayTeamId": 177846,
       "awayTeamName": "RIDGE MEADOWS MHA U18 C7",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 2,
+      "awayScore": 3,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Port Moody Recreation Complex 1"
     },
     {
@@ -14084,10 +14084,10 @@
       "homeTeamName": "RIDGE MEADOWS MHA U18 C2",
       "awayTeamId": 177890,
       "awayTeamName": "RIDGE MEADOWS MHA U18 C3",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 7,
+      "awayScore": 4,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Pitt Meadows Arena Complex Chrysler Gold"
     },
     {
@@ -19681,10 +19681,10 @@
       "homeTeamName": "NORTH VANCOUVER MHA U18 C1",
       "awayTeamId": 177898,
       "awayTeamName": "NORTH VANCOUVER MHA U18 C6",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 5,
+      "awayScore": 5,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Karen Magnussen Arena"
     },
     {
@@ -19698,10 +19698,10 @@
       "homeTeamName": "SUNSHINE COAST MHA U18 C2",
       "awayTeamId": 177899,
       "awayTeamName": "NORTH SHORE WINTER CLUB MHA U18 C1",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 3,
+      "awayScore": 3,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Sunshine Coast Arena"
     },
     {
@@ -19715,10 +19715,10 @@
       "homeTeamName": "SQUAMISH MHA U18 C2",
       "awayTeamId": 177881,
       "awayTeamName": "SUNSHINE COAST MHA U18 C1",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 1,
+      "awayScore": 5,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Brennan Park Arena"
     },
     {
@@ -19732,10 +19732,10 @@
       "homeTeamName": "NORTH VANCOUVER MHA U18 C3",
       "awayTeamId": 177858,
       "awayTeamName": "WEST VANCOUVER MHA U18 C1",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 14,
+      "awayScore": 2,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Canlan Ice Sports North Shore 1 Red"
     },
     {
@@ -19749,10 +19749,10 @@
       "homeTeamName": "NORTH VANCOUVER MHA U18 C5",
       "awayTeamId": 177900,
       "awayTeamName": "NORTH VANCOUVER MHA U18 C2",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 6,
+      "awayScore": 1,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Canlan Ice Sports North Shore 2 Blue"
     },
     {
@@ -25862,10 +25862,10 @@
       "homeTeamName": "RIDGE MEADOWS MHA (1) U18 A2 TIER 2",
       "awayTeamId": 177467,
       "awayTeamName": "ALDERGROVE MHA (3) U18 A1 TIER 3",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 0,
+      "awayScore": 0,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Pitt Meadows Arena Complex Chrysler Gold"
     },
     {
@@ -25879,10 +25879,10 @@
       "homeTeamName": "PORT COQUITLAM MHA (2) U18 A1 TIER 2",
       "awayTeamId": 178636,
       "awayTeamName": "RICHMOND JETS MHA (1) U18 A1 TIER 1",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 4,
+      "awayScore": 3,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Port Coquitlam Community Centre Arena 1 - Jon Baillie"
     },
     {
@@ -25896,10 +25896,10 @@
       "homeTeamName": "ARBUTUS CLUB (3) U18 A1 TIER 3",
       "awayTeamId": 178646,
       "awayTeamName": "NORTH SHORE WINTER CLUB MHA (1) U18 A1 TIER 1",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 6,
+      "awayScore": 2,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Arbutus Club Ice Rink"
     },
     {
@@ -25913,10 +25913,10 @@
       "homeTeamName": "SQUAMISH MHA (3) U18 TIER 4 A2",
       "awayTeamId": 178635,
       "awayTeamName": "SURREY MHA (2) U18 A2 TIER 3 THUNDER",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 2,
+      "awayScore": 6,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Brennan Park Arena"
     },
     {
@@ -25930,10 +25930,10 @@
       "homeTeamName": "NORTH DELTA MHA (2) U18 A1 TIER 2 SUN DEVILS",
       "awayTeamId": 178634,
       "awayTeamName": "VANCOUVER THUNDERBIRD MHA (1) U18 A2 TIER 2",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 2,
+      "awayScore": 2,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Sungod Recreation Centre"
     },
     {
@@ -25947,10 +25947,10 @@
       "homeTeamName": "SOUTH DELTA MHA (2) U18 A1 TIER 2 STORM",
       "awayTeamId": 178630,
       "awayTeamName": "SQUAMISH MHA (3) U18 TIER 3 A1",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 2,
+      "awayScore": 3,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Ladner Leisure Centre"
     },
     {
@@ -25964,10 +25964,10 @@
       "homeTeamName": "EYH Jr. Silvertips High School (PNAHA/PCAHA U18 A)",
       "awayTeamId": 178616,
       "awayTeamName": "THUNDER HUSKIES (2) U18 A2 TIER 3",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 1,
+      "awayScore": 9,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Angel of the Winds Arena Main"
     },
     {
@@ -25981,10 +25981,10 @@
       "homeTeamName": "VANCOUVER THUNDERBIRD MHA (1) U18 A1 TIER 1",
       "awayTeamId": 177463,
       "awayTeamName": "CHILLIWACK MHA (1) U18 A1 TIER 1 JR BRUINS",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 6,
+      "awayScore": 6,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "UBC B Father David Bauer Arena"
     },
     {
@@ -25998,10 +25998,10 @@
       "homeTeamName": "SUNSHINE COAST MHA (3) U18 A1 TIER 3 BLUES",
       "awayTeamId": 177464,
       "awayTeamName": "CHILLIWACK MHA (1) U18 A2 TIER 2 JR BRUINS",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 6,
+      "awayScore": 2,
       "decidedBy": null,
-      "status": "awaiting",
+      "status": "final",
       "arena": "Gibsons & Area Community Centre"
     },
     {
@@ -29931,10 +29931,10 @@
       "homeTeamName": "BURNABY MHA U18 C4",
       "awayTeamId": 177861,
       "awayTeamName": "RICHMOND JETS MHA U18 C3",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 0,
+      "awayScore": 5,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Bill Copeland Sports Centre BCSC"
     },
     {
@@ -29948,10 +29948,10 @@
       "homeTeamName": "VANCOUVER THUNDERBIRD MHA U18 C6",
       "awayTeamId": 177865,
       "awayTeamName": "VANCOUVER THUNDERBIRD MHA U18 C4",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 4,
+      "awayScore": 2,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Kitsilano Community Centre Kitsilano Rink"
     },
     {
@@ -29965,10 +29965,10 @@
       "homeTeamName": "VANCOUVER MHA U18 C1",
       "awayTeamId": 177875,
       "awayTeamName": "VANCOUVER THUNDERBIRD MHA U18 C3",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 5,
+      "awayScore": 8,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "PNE Agrodome"
     },
     {
@@ -29982,10 +29982,10 @@
       "homeTeamName": "VANCOUVER THUNDERBIRD MHA U18 C1",
       "awayTeamId": 177868,
       "awayTeamName": "VANCOUVER THUNDERBIRD MHA U18 C5",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 7,
+      "awayScore": 2,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Hillcrest Centre Arena"
     },
     {
@@ -29999,10 +29999,10 @@
       "homeTeamName": "VANCOUVER MHA U18 C4",
       "awayTeamId": 177927,
       "awayTeamName": "BURNABY MHA U18 C5",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 5,
+      "awayScore": 1,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "PNE Agrodome"
     },
     {
@@ -30016,10 +30016,10 @@
       "homeTeamName": "RICHMOND JETS MHA U18 C4",
       "awayTeamId": 177864,
       "awayTeamName": "RICHMOND JETS MHA U18 C6",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 1,
+      "awayScore": 2,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Richmond Ice Centre Coliseum"
     },
     {

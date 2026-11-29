@@ -5060,10 +5060,10 @@
       "homeTeamName": "CLOVERDALE MHA U9 C1",
       "awayTeamId": 178027,
       "awayTeamName": "SOUTH DELTA MHA U9 C1",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 0,
+      "awayScore": 0,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Cloverdale Sport & Ice Complex 1-Blue"
     },
     {
@@ -5077,10 +5077,10 @@
       "homeTeamName": "SOUTH DELTA MHA U9 C9",
       "awayTeamId": 178087,
       "awayTeamName": "CLOVERDALE MHA U9 C7",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 0,
+      "awayScore": 0,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Tilbury Ice"
     },
     {
@@ -5094,10 +5094,10 @@
       "homeTeamName": "SOUTH DELTA MHA U9 C8",
       "awayTeamId": 226362,
       "awayTeamName": "WCAHA 8UC2 (PCAHA U9 C2)",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 0,
+      "awayScore": 0,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Tilbury Ice"
     },
     {
@@ -5111,10 +5111,10 @@
       "homeTeamName": "WCAHA 8UC (PCAHA U9 C1)",
       "awayTeamId": 178016,
       "awayTeamName": "SURREY MHA U9 C2 SY2",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 0,
+      "awayScore": 0,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Sportsplex Arena 1"
     },
     {
@@ -5128,10 +5128,10 @@
       "homeTeamName": "SOUTH DELTA MHA U9 C5",
       "awayTeamId": 221107,
       "awayTeamName": "CLOVERDALE MHA U9 C9",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 0,
+      "awayScore": 0,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Tilbury Ice"
     },
     {
@@ -5145,10 +5145,10 @@
       "homeTeamName": "SOUTH DELTA MHA U9 C3",
       "awayTeamId": 178013,
       "awayTeamName": "SURREY MHA U9 C4 SY4",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 0,
+      "awayScore": 0,
       "decidedBy": null,
-      "status": "awaiting",
+      "status": "final",
       "arena": "Tilbury Ice"
     },
     {
@@ -12873,10 +12873,10 @@
       "homeTeamName": "VANCOUVER FEMALE IHA U9 C1",
       "awayTeamId": 177562,
       "awayTeamName": "SURREY FEMALE HA U9 C3",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 0,
+      "awayScore": 0,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Surrey Sport & Leisure Centre Arena 1"
     },
     {
@@ -12890,10 +12890,10 @@
       "homeTeamName": "NORTH SHORE FEMALE IHA U9 C1",
       "awayTeamId": 177558,
       "awayTeamName": "TRI CITIES FEMALE IHA U9 C2",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 0,
+      "awayScore": 0,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Surrey Sport & Leisure Centre Arena 2"
     },
     {
@@ -12907,10 +12907,10 @@
       "homeTeamName": "SURREY FEMALE HA U9 C2",
       "awayTeamId": 177554,
       "awayTeamName": "VANCOUVER FEMALE IHA U9 C3",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 0,
+      "awayScore": 0,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Surrey Sport & Leisure Centre Arena 1"
     },
     {
@@ -12924,10 +12924,10 @@
       "homeTeamName": "TRI CITIES FEMALE IHA U9 C1",
       "awayTeamId": 177572,
       "awayTeamName": "LANGLEY GIRLS IHA U9 C3",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 0,
+      "awayScore": 0,
       "decidedBy": null,
-      "status": "awaiting",
+      "status": "final",
       "arena": "Surrey Sport & Leisure Centre Arena 2"
     },
     {
@@ -12941,10 +12941,10 @@
       "homeTeamName": "LANGLEY GIRLS IHA U9 C2",
       "awayTeamId": 177565,
       "awayTeamName": "SURREY FEMALE HA U9 C1",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 0,
+      "awayScore": 0,
       "decidedBy": null,
-      "status": "awaiting",
+      "status": "final",
       "arena": "Surrey Sport & Leisure Centre Arena 1"
     },
     {
@@ -17331,10 +17331,10 @@
       "homeTeamName": "VANCOUVER MHA U9 C7",
       "awayTeamId": 178009,
       "awayTeamName": "VANCOUVER MHA U9 C4",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 0,
+      "awayScore": 0,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "PNE Agrodome"
     },
     {
@@ -17348,10 +17348,10 @@
       "homeTeamName": "RICHMOND JETS MHA U9 C8",
       "awayTeamId": 177993,
       "awayTeamName": "VANCOUVER THUNDERBIRD MHA U9 C8",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 0,
+      "awayScore": 0,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Richmond Ice Centre Coliseum"
     },
     {
@@ -17365,10 +17365,10 @@
       "homeTeamName": "RICHMOND JETS MHA U9 C7",
       "awayTeamId": 178001,
       "awayTeamName": "VANCOUVER THUNDERBIRD MHA U9 C6",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 0,
+      "awayScore": 0,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Richmond Ice Centre Coliseum"
     },
     {
@@ -17385,7 +17385,7 @@
       "homeScore": null,
       "awayScore": null,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "awaiting",
       "arena": "Queens Park Arena 1"
     },
     {
@@ -17399,10 +17399,10 @@
       "homeTeamName": "VANCOUVER THUNDERBIRD MHA U9 C7",
       "awayTeamId": 220852,
       "awayTeamName": "VANCOUVER MHA U9 C8",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 0,
+      "awayScore": 0,
       "decidedBy": null,
-      "status": "awaiting",
+      "status": "final",
       "arena": "Kerrisdale Cyclone Taylor Arena"
     },
     {
@@ -17416,10 +17416,10 @@
       "homeTeamName": "VANCOUVER THUNDERBIRD MHA U9 C5",
       "awayTeamId": 177985,
       "awayTeamName": "RICHMOND JETS MHA U9 C5",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 0,
+      "awayScore": 0,
       "decidedBy": null,
-      "status": "awaiting",
+      "status": "final",
       "arena": "UBC C Protrans Arena"
     },
     {
