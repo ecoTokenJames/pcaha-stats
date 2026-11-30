@@ -1018,3 +1018,107 @@ export function sortGroups(groups: string[]): string[] {
   return sortGroupNames(groups);
 }
 
+
+// ==================== Player careers ====================
+
+/** One season on one team, for one kind of games (from this season's data or history) */
+export interface CareerRow {
+  season: string;
+  teamId: number;
+  teamName: string;
+  division: string;
+  number: number;
+  /** League, Placement, Playoffs or Tournament */
+  type: string;
+  gamesPlayed: number;
+  goals: number;
+  assists: number;
+  points: number;
+  pim: number;
+}
+
+export interface PlayerCareer {
+  participantId: number;
+  name: string;
+  number: number | null;
+  position: string | null;
+  rows: CareerRow[];
+}
+
+/**
+ * Everything we have for one player (Spordle keeps the same participant id from
+ * season to season): this season's stats plus past seasons back to 2023-24.
+ * null for unknown players and for those removed or withheld on request.
+ */
+export function getPlayerCareer(participantId: number): PlayerCareer | null {
+  const current = getAllPlayers().filter((p) => p.participantId === participantId);
+  const past = getPlayerHistory()[String(participantId)] ?? [];
+  if (current.length === 0 && past.length === 0) return null;
+
+  // This season's rows are per schedule: add them up per team and kind of games
+  const byKey = new Map<string, CareerRow>();
+  for (const p of current) {
+    const type = getScheduleType(p);
+    const key = `${p.teamId}|${type}`;
+    const row = byKey.get(key) ?? {
+      season: SEASON,
+      teamId: p.teamId,
+      teamName: p.teamName,
+      division: p.divisionName,
+      number: p.number,
+      type,
+      gamesPlayed: 0,
+      goals: 0,
+      assists: 0,
+      points: 0,
+      pim: 0,
+    };
+    row.gamesPlayed += p.gamesPlayed;
+    row.goals += p.goals;
+    row.assists += p.assists;
+    row.points += p.points;
+    row.pim += p.pim;
+    byKey.set(key, row);
+  }
+
+  const latest = current.reduce<PlayerStat | null>(
+    (best, p) => (!best || p.gamesPlayed > best.gamesPlayed ? p : best),
+    null
+  );
+  const name = latest?.name ?? past[past.length - 1]?.name ?? "";
+  if (!name || name === "Name withheld") return null;
+
+  return {
+    participantId,
+    name,
+    number: latest?.number ?? past[past.length - 1]?.number ?? null,
+    position: latest?.position || null,
+    rows: [
+      ...past.map((h) => ({
+        season: h.season,
+        teamId: h.teamId,
+        teamName: h.teamName,
+        division: h.division,
+        number: h.number,
+        type: h.type,
+        gamesPlayed: h.gamesPlayed,
+        goals: h.goals,
+        assists: h.assists,
+        points: h.points,
+        pim: h.pim,
+      })),
+      ...byKey.values(),
+    ],
+  };
+}
+
+/** Link to a team's page for a season (rep, house or female, whichever lists it), or null */
+export function teamPageHref(season: string, division: string, teamId: number): string | null {
+  for (const category of ["rep", "house", "female"] as HockeyCategory[]) {
+    const standings = getFilteredStandings(division, category, season);
+    if (Object.values(standings).some((s) => s.teams.some((t) => t.teamId === teamId))) {
+      return `${seasonBase(season)}/standings/${category}/${division.toLowerCase()}/team/${teamId}`;
+    }
+  }
+  return null;
+}

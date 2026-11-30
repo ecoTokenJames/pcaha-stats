@@ -49,10 +49,10 @@ export function SearchBox() {
       .filter((t) => matches(normalize(`${t.name} ${t.label}`), words))
       .slice(0, MAX_RESULTS);
     const players = [];
-    for (const [name, number, teamIdx] of index.players) {
+    for (const [name, number, teamIdx, id] of index.players) {
       const team = index.teams[teamIdx];
       if (matches(normalize(`${name} #${number} ${team.name} ${team.label}`), words)) {
-        players.push({ name, number, team });
+        players.push({ name, number, team, id });
         if (players.length >= MAX_RESULTS) break;
       }
     }
@@ -109,7 +109,10 @@ export function SearchBox() {
           >
             {results.players.map((p, i) => (
               <li key={`${p.team.id}-${p.name}-${i}`}>
-                <Link href={p.team.href} className="block px-4 py-2.5 hover:bg-blue-50/50">
+                <Link
+                  href={p.id && p.name !== "Name withheld" ? `/players/${p.id}` : p.team.href}
+                  className="block px-4 py-2.5 hover:bg-blue-50/50"
+                >
                   <div className="font-medium text-gray-900 text-sm">
                     {p.name}
                     {p.number > 0 && (

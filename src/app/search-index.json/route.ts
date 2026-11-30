@@ -18,8 +18,8 @@ export interface SearchTeam {
   href: string;
 }
 
-/** [name, jersey number, index into teams] (kept compact: there are ~12k) */
-export type SearchPlayer = [string, number, number];
+/** [name, jersey number, index into teams, participant id] (kept compact: there are ~12k) */
+export type SearchPlayer = [string, number, number, number];
 
 /**
  * Every team and player with a link to the team's page. A team in several
@@ -65,7 +65,7 @@ export function GET() {
       const key = `${p.participantId}-${p.teamId}`;
       if (team === undefined || seen.has(key)) continue;
       seen.add(key);
-      players.push([p.name, p.number, team]);
+      players.push([p.name, p.number, team, p.participantId]);
     }
   }
 
