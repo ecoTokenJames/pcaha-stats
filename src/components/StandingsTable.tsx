@@ -6,7 +6,7 @@ import type { GameView, TeamStanding } from "@/lib/data";
 import { GamesList } from "./GamesList";
 import { TeamStar } from "./FavoriteStar";
 import { TeamName } from "./TeamName";
-import { showsSportsmanship, SPORTSMANSHIP_TITLE } from "@/lib/sportsmanship";
+import { columnLegend, pimPerGame, showsPenaltyMinutes, showsSportsmanship, SPORTSMANSHIP_TITLE } from "@/lib/sportsmanship";
 import { useStandingsFilter } from "./StandingsFilter";
 
 type SortKey = keyof TeamStanding;
@@ -113,6 +113,8 @@ export function StandingsTable({
 
   // Sportsmanship points, only where this league awards them
   const showSp = showsSportsmanship(teams);
+  // Penalty minutes: a heads-up for families about how physical a team plays
+  const showPim = showsPenaltyMinutes(teams);
 
   const columns: { key: SortKey; label: string; title: string; className?: string }[] = [
     { key: "rank", label: "#", title: "Rank" },
@@ -131,6 +133,12 @@ export function StandingsTable({
     { key: "goalsFor", label: "GF", title: "Goals For" },
     { key: "goalsAgainst", label: "GA", title: "Goals Against" },
     { key: "diff", label: "DIFF", title: "Goal Differential" },
+    ...(showPim
+      ? [
+          { key: "pim" as SortKey, label: "PIM", title: "Penalty minutes" },
+          { key: "pimPerGame" as SortKey, label: "PIM/GP", title: "Penalty minutes per game" },
+        ]
+      : []),
   ];
 
   // Which group each game belongs to: Spordle's group, else the home/away team's
@@ -271,12 +279,18 @@ export function StandingsTable({
                   >
                     {team.diff > 0 ? `+${team.diff}` : team.diff}
                   </td>
+                  {showPim && (
+                    <>
+                      <td className="px-1.5 sm:px-2 py-2 text-center">{team.pim}</td>
+                      <td className="px-1.5 sm:px-2 py-2 text-center">{pimPerGame(team)}</td>
+                    </>
+                  )}
                 </tr>
               ))}
             </tbody>
           </table>
-          {showSp && (
-            <p className="px-4 py-2 text-xs text-gray-500">SP = sportsmanship points.</p>
+          {(showSp || showPim) && (
+            <p className="px-4 py-2 text-xs text-gray-500">{columnLegend(showSp, showPim)}</p>
           )}
           </div>
           )}

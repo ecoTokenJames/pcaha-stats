@@ -4,7 +4,7 @@ import { useMemo } from "react";
 import type { GameView, PlayerStat, TeamStanding } from "@/lib/data";
 import { GamesList } from "./GamesList";
 import { TeamName } from "./TeamName";
-import { showsSportsmanship, SPORTSMANSHIP_TITLE } from "@/lib/sportsmanship";
+import { columnLegend, showsPenaltyMinutes, showsSportsmanship, SPORTSMANSHIP_TITLE } from "@/lib/sportsmanship";
 
 /** Just the player fields this page shows */
 export type TournamentPlayer = Pick<
@@ -112,6 +112,11 @@ export function TournamentDetail({
                   )}
                     <th className="px-0.5 sm:px-2 py-2 text-center font-medium text-gray-500 w-6 sm:w-10">GF</th>
                     <th className="px-0.5 sm:px-2 py-2 text-center font-medium text-gray-500 w-6 sm:w-10">GA</th>
+                    {showsPenaltyMinutes(group.teams) && (
+                      <th title="Penalty minutes" className="px-0.5 sm:px-2 py-2 text-center font-medium text-gray-500 w-6 sm:w-10">
+                        PIM
+                      </th>
+                    )}
                   </tr>
                 </thead>
                 <tbody>
@@ -136,15 +141,21 @@ export function TournamentDetail({
                     )}
                       <td className="px-0.5 sm:px-2 py-1.5 sm:py-2 text-center">{team.goalsFor}</td>
                       <td className="px-0.5 sm:px-2 py-1.5 sm:py-2 text-center">{team.goalsAgainst}</td>
+                      {showsPenaltyMinutes(group.teams) && (
+                        <td className="px-0.5 sm:px-2 py-1.5 sm:py-2 text-center">{team.pim}</td>
+                      )}
                     </tr>
                   ))}
                 </tbody>
               </table>
             </div>
           )}
-          {(group.note || showsSportsmanship(group.teams)) && (
+          {(group.note || showsSportsmanship(group.teams) || showsPenaltyMinutes(group.teams)) && (
             <p className="px-3 sm:px-4 py-2 text-xs text-gray-500">
-              {[showsSportsmanship(group.teams) && "SP = sportsmanship points.", group.note]
+              {[
+                columnLegend(showsSportsmanship(group.teams), showsPenaltyMinutes(group.teams)).replace(" (PIM/GP per game)", ""),
+                group.note,
+              ]
                 .filter(Boolean)
                 .join(" ")}
             </p>
