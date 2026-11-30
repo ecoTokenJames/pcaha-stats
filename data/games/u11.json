@@ -2529,10 +2529,10 @@
       "homeTeamName": "LANGLEY MHA U11 C8",
       "awayTeamId": 177767,
       "awayTeamName": "CLOVERDALE MHA U11 C5",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 10,
+      "awayScore": 5,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "The Arenas at LEC 2"
     },
     {
@@ -2546,10 +2546,10 @@
       "homeTeamName": "SOUTH DELTA MHA U11 C3",
       "awayTeamId": 177728,
       "awayTeamName": "SOUTH DELTA MHA U11 C1",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 14,
+      "awayScore": 6,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Tilbury Ice"
     },
     {
@@ -2563,10 +2563,10 @@
       "homeTeamName": "SOUTH DELTA MHA U11 C6",
       "awayTeamId": 177762,
       "awayTeamName": "CLOVERDALE MHA U11 C2",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 11,
+      "awayScore": 4,
       "decidedBy": null,
-      "status": "awaiting",
+      "status": "final",
       "arena": "Ladner Leisure Centre"
     },
     {
@@ -4214,10 +4214,10 @@
       "homeTeamName": "MISSION MHA U11 C2",
       "awayTeamId": 177785,
       "awayTeamName": "ABBOTSFORD MHA U11 C4",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 1,
+      "awayScore": 9,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Mission Leisure Centre North"
     },
     {
@@ -4231,10 +4231,10 @@
       "homeTeamName": "ALDERGROVE MHA U11 C2",
       "awayTeamId": 177759,
       "awayTeamName": "CHILLIWACK MHA U11 C3",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 2,
+      "awayScore": 7,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Aldergrove Community Centre 1"
     },
     {
@@ -4248,10 +4248,10 @@
       "homeTeamName": "MISSION MHA U11 C1",
       "awayTeamId": 177765,
       "awayTeamName": "CHILLIWACK MHA U11 C5",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 1,
+      "awayScore": 8,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Mission Leisure Centre North"
     },
     {
@@ -6411,10 +6411,10 @@
       "homeTeamName": "SURREY FEMALE HA U11 C1",
       "awayTeamId": 177474,
       "awayTeamName": "BURNABY FEMALE IHA U11 A1",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 2,
+      "awayScore": 2,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Surrey Sport & Leisure Centre Arena 2"
     },
     {
@@ -6428,10 +6428,10 @@
       "homeTeamName": "RICHMOND RAVENS U11 A1",
       "awayTeamId": 223856,
       "awayTeamName": "NORTH SHORE WINTER CLUB MHA FEMALE U11 A1",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 4,
+      "awayScore": 2,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Richmond Ice Centre Coliseum"
     },
     {
@@ -8496,23 +8496,6 @@
       "arena": "Pitt Meadows Arena Complex Jeep Blue"
     },
     {
-      "id": 1011476,
-      "number": "U11L4824",
-      "date": "2026-12-20",
-      "startTime": "2026-12-20T16:30:00.000Z",
-      "groupId": 7004,
-      "groupName": "Red Flight - West",
-      "homeTeamId": 177606,
-      "homeTeamName": "SUNSHINE COAST MHA FEMALE U11 C1",
-      "awayTeamId": 186645,
-      "awayTeamName": "DELTA FEMALE U11",
-      "homeScore": null,
-      "awayScore": null,
-      "decidedBy": null,
-      "status": "scheduled",
-      "arena": "Gibsons & Area Community Centre"
-    },
-    {
       "id": 1011433,
       "number": "U11L4724",
       "date": "2026-12-19",
@@ -9023,6 +9006,23 @@
       "arena": "North Shore Winter Club Main Rink"
     },
     {
+      "id": 1011476,
+      "number": "U11L4824",
+      "date": "2026-12-04",
+      "startTime": "2026-12-05T01:45:00.000Z",
+      "groupId": 7004,
+      "groupName": "Red Flight - West",
+      "homeTeamId": 177606,
+      "homeTeamName": "SUNSHINE COAST MHA FEMALE U11 C1",
+      "awayTeamId": 186645,
+      "awayTeamName": "DELTA FEMALE U11",
+      "homeScore": null,
+      "awayScore": null,
+      "decidedBy": null,
+      "status": "scheduled",
+      "arena": "Sunshine Coast Arena"
+    },
+    {
       "id": 1011446,
       "number": "U11L4719",
       "date": "2026-12-03",
@@ -9101,10 +9101,10 @@
       "homeTeamName": "VANCOUVER FEMALE IHA U11 C3",
       "awayTeamId": 177624,
       "awayTeamName": "NORTH SHORE WINTER CLUB MHA FEMALE U11 C1",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 1,
+      "awayScore": 11,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Hillcrest Centre Arena"
     },
     {
@@ -10939,10 +10939,10 @@
       "homeTeamName": "RIDGE MEADOWS MHA U11 C1",
       "awayTeamId": 177753,
       "awayTeamName": "COQUITLAM MHA U11 C4",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 4,
+      "awayScore": 4,
       "decidedBy": null,
-      "status": "awaiting",
+      "status": "final",
       "arena": "Pitt Meadows Arena Complex Chrysler Gold"
     },
     {
@@ -10956,10 +10956,10 @@
       "homeTeamName": "RIDGE MEADOWS MHA U11 C5",
       "awayTeamId": 177692,
       "awayTeamName": "COQUITLAM MHA U11 C5",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 5,
+      "awayScore": 9,
       "decidedBy": null,
-      "status": "awaiting",
+      "status": "final",
       "arena": "Planet Ice Maple Ridge 2"
     },
     {
@@ -21450,10 +21450,10 @@
       "homeTeamName": "BURNABY MHA U11 C6",
       "awayTeamId": 177700,
       "awayTeamName": "RICHMOND JETS MHA U11 C5",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 8,
+      "awayScore": 3,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Kensington Arena"
     },
     {
@@ -21467,10 +21467,10 @@
       "homeTeamName": "VANCOUVER THUNDERBIRD MHA U11 C2",
       "awayTeamId": 177709,
       "awayTeamName": "VANCOUVER THUNDERBIRD MHA U11 C4",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 3,
+      "awayScore": 6,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "UBC C Protrans Arena"
     },
     {
@@ -21484,10 +21484,10 @@
       "homeTeamName": "BURNABY MHA U11 C5",
       "awayTeamId": 177705,
       "awayTeamName": "RICHMOND JETS MHA U11 C1",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 1,
+      "awayScore": 7,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Kensington Arena"
     },
     {
@@ -21501,10 +21501,10 @@
       "homeTeamName": "RICHMOND JETS MHA U11 C3",
       "awayTeamId": 177716,
       "awayTeamName": "VANCOUVER MHA U11 C5",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 6,
+      "awayScore": 2,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Richmond Ice Centre Igloo"
     },
     {
@@ -24888,10 +24888,10 @@
       "homeTeamName": "RICHMOND JETS MHA U11 A4",
       "awayTeamId": 178250,
       "awayTeamName": "VANCOUVER THUNDERBIRD MHA U11 A4",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 8,
+      "awayScore": 5,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Minoru Arena Stadium"
     },
     {
@@ -24905,10 +24905,10 @@
       "homeTeamName": "CLOVERDALE MHA U11 A3",
       "awayTeamId": 178265,
       "awayTeamName": "SOUTH DELTA MHA U11 A3 STORM",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 0,
+      "awayScore": 5,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Cloverdale Sport & Ice Complex 1-Blue"
     },
     {
@@ -24922,10 +24922,10 @@
       "homeTeamName": "NORTH DELTA MHA U11 A1 SUN DEVILS",
       "awayTeamId": 178230,
       "awayTeamName": "SEMIAHMOO MHA U11 A3",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 2,
+      "awayScore": 3,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Sungod Recreation Centre"
     },
     {
@@ -24939,10 +24939,10 @@
       "homeTeamName": "RIDGE MEADOWS MHA U11 A2",
       "awayTeamId": 178305,
       "awayTeamName": "ABBOTSFORD MHA U11 A1 HAWKS",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 1,
+      "awayScore": 6,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Planet Ice Maple Ridge 2"
     },
     {
@@ -24956,10 +24956,10 @@
       "homeTeamName": "NORTH VANCOUVER MHA U11 A2",
       "awayTeamId": 178258,
       "awayTeamName": "SUNSHINE COAST MHA U11 A",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 13,
+      "awayScore": 3,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Canlan Ice Sports North Shore 1 Red"
     },
     {
@@ -24973,10 +24973,10 @@
       "homeTeamName": "SNO-KING JR. THUNDERBIRDS 10U A (PCAHA U11 A1)",
       "awayTeamId": 178231,
       "awayTeamName": "SEMIAHMOO MHA U11 A2",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 2,
+      "awayScore": 4,
       "decidedBy": null,
-      "status": "awaiting",
+      "status": "final",
       "arena": "Sno-King Ice Arena Kirkland"
     },
     {
@@ -24990,10 +24990,10 @@
       "homeTeamName": "VANCOUVER THUNDERBIRD MHA U11 A1",
       "awayTeamId": 178300,
       "awayTeamName": "BURNABY MHA U11 A1",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 1,
+      "awayScore": 0,
       "decidedBy": null,
-      "status": "awaiting",
+      "status": "final",
       "arena": "Sunset Arena"
     },
     {
@@ -25007,10 +25007,10 @@
       "homeTeamName": "LANGLEY MHA U11 A2 EAGLES",
       "awayTeamId": 178306,
       "awayTeamName": "ABBOTSFORD MHA U11 A2 HAWKS",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 6,
+      "awayScore": 1,
       "decidedBy": null,
-      "status": "awaiting",
+      "status": "final",
       "arena": "The Arenas at LEC 2"
     },
     {

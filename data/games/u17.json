@@ -31,7 +31,7 @@
       "homeScore": null,
       "awayScore": null,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "postponed",
       "arena": "Planet Ice Maple Ridge 1 Cam Neely"
     },
     {
@@ -766,23 +766,6 @@
       "arena": "Ladner Leisure Centre"
     },
     {
-      "id": 1044433,
-      "number": "U17L2279",
-      "date": "2026-12-13",
-      "startTime": "2026-12-14T03:45:00.000Z",
-      "groupId": 6989,
-      "groupName": "Flight 1",
-      "homeTeamId": 225619,
-      "homeTeamName": "VANCOUVER THUNDERBIRD MHA (1) U18 A3 TIER 3 (U17A)",
-      "awayTeamId": 178626,
-      "awayTeamName": "NORTH DELTA MHA (2) U18 A2 TIER 3 SUN DEVILS (U17A)",
-      "homeScore": null,
-      "awayScore": null,
-      "decidedBy": null,
-      "status": "postponed",
-      "arena": "Hillcrest Centre Arena"
-    },
-    {
       "id": 1044451,
       "number": "U17L2278",
       "date": "2026-12-13",
@@ -936,6 +919,23 @@
       "arena": "Ladner Leisure Centre"
     },
     {
+      "id": 1044433,
+      "number": "U17L2279",
+      "date": "2026-12-06",
+      "startTime": "2026-12-07T03:45:00.000Z",
+      "groupId": 6989,
+      "groupName": "Flight 1",
+      "homeTeamId": 225619,
+      "homeTeamName": "VANCOUVER THUNDERBIRD MHA (1) U18 A3 TIER 3 (U17A)",
+      "awayTeamId": 178626,
+      "awayTeamName": "NORTH DELTA MHA (2) U18 A2 TIER 3 SUN DEVILS (U17A)",
+      "homeScore": null,
+      "awayScore": null,
+      "decidedBy": null,
+      "status": "scheduled",
+      "arena": "Hillcrest Centre Arena"
+    },
+    {
       "id": 937984,
       "number": "U17L2220",
       "date": "2026-12-05",
@@ -1000,7 +1000,7 @@
       "homeScore": null,
       "awayScore": null,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "postponed",
       "arena": "Sungod Recreation Centre"
     },
     {
@@ -1031,10 +1031,10 @@
       "homeTeamName": "VANCOUVER THUNDERBIRD MHA (1) U18 A3 TIER 3 (U17A)",
       "awayTeamId": 178642,
       "awayTeamName": "SOUTH DELTA MHA (2) U18 A2 TIER 3 STORM (U17A)",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 2,
+      "awayScore": 4,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Hillcrest Centre Arena"
     },
     {
@@ -1048,10 +1048,10 @@
       "homeTeamName": "RIDGE MEADOWS MHA (1) U18 A4 TIER 4 (U17A)",
       "awayTeamId": 178633,
       "awayTeamName": "RICHMOND JETS MHA (1) U18 A2 TIER 2 (U17A)",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 8,
+      "awayScore": 1,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Planet Ice Maple Ridge 1 Cam Neely"
     },
     {
@@ -1065,10 +1065,10 @@
       "homeTeamName": "LANGLEY MHA (1) U18 A4 TIER 4 EAGLES (U17A)",
       "awayTeamId": 178626,
       "awayTeamName": "NORTH DELTA MHA (2) U18 A2 TIER 3 SUN DEVILS (U17A)",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 8,
+      "awayScore": 1,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "The Arenas at LEC 1"
     },
     {

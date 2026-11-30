@@ -2155,10 +2155,10 @@
       "homeTeamName": "LANGLEY MHA U13 C6",
       "awayTeamId": 178382,
       "awayTeamName": "CLOVERDALE MHA U13 C2",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 4,
+      "awayScore": 4,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Langley Sportsplex 2"
     },
     {
@@ -2172,10 +2172,10 @@
       "homeTeamName": "CLOVERDALE MHA U13 C3",
       "awayTeamId": 178310,
       "awayTeamName": "SEMIAHMOO MHA U13 C5 (SE5)",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 5,
+      "awayScore": 6,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Surrey Sport & Leisure Centre Arena 3"
     },
     {
@@ -2189,10 +2189,10 @@
       "homeTeamName": "SOUTH DELTA MHA U13 C4",
       "awayTeamId": 223655,
       "awayTeamName": "WCAHA 12UC (PCAHA U13 C1)",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 5,
+      "awayScore": 1,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "South Delta Recreation Centre Main Rink (SDRC)"
     },
     {
@@ -2206,10 +2206,10 @@
       "homeTeamName": "LANGLEY MHA U13 C4",
       "awayTeamId": 178323,
       "awayTeamName": "LANGLEY MHA U13 C2",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 3,
+      "awayScore": 7,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "The Arenas at LEC 2"
     },
     {
@@ -3738,10 +3738,10 @@
       "homeTeamName": "ALDERGROVE MHA U13 C1",
       "awayTeamId": 178393,
       "awayTeamName": "ABBOTSFORD MHA U13 C3",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 5,
+      "awayScore": 4,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Aldergrove Community Centre 1"
     },
     {
@@ -3755,10 +3755,10 @@
       "homeTeamName": "ALDERGROVE MHA U13 C3",
       "awayTeamId": 221132,
       "awayTeamName": "ABBOTSFORD MHA U13 C6",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 6,
+      "awayScore": 1,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Aldergrove Community Centre 1"
     },
     {
@@ -7057,10 +7057,10 @@
       "homeTeamName": "BURNABY FEMALE IHA U13 A1",
       "awayTeamId": 177508,
       "awayTeamName": "LANGLEY GIRLS IHA U13 A1",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 7,
+      "awayScore": 1,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Rosemary Brown Recreation Centre A"
     },
     {
@@ -7074,10 +7074,10 @@
       "homeTeamName": "MEADOW RIDGE FEMALE MHA U13 A1",
       "awayTeamId": 177511,
       "awayTeamName": "RICHMOND RAVENS U13 A1",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 2,
+      "awayScore": 2,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Planet Ice Maple Ridge 2"
     },
     {
@@ -7091,10 +7091,10 @@
       "homeTeamName": "TRI CITIES FEMALE IHA U13 A1",
       "awayTeamId": 224897,
       "awayTeamName": "SEATTLE RED HAWKS 12U A (PCAHA U13 A1)",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 3,
+      "awayScore": 0,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Planet Ice Coquitlam 1 Mars"
     },
     {
@@ -10417,6 +10417,23 @@
       "arena": "Killarney Community Centre 1"
     },
     {
+      "id": 1011269,
+      "number": "U13L4817",
+      "date": "2026-12-07",
+      "startTime": "2026-12-08T02:45:00.000Z",
+      "groupId": 7006,
+      "groupName": "Red Flight",
+      "homeTeamId": 223853,
+      "homeTeamName": "MEADOW RIDGE FEMALE MHA U13 C2",
+      "awayTeamId": 220148,
+      "awayTeamName": "WHISTLER MHA FEMALE U13 C1",
+      "homeScore": null,
+      "awayScore": null,
+      "decidedBy": null,
+      "status": "scheduled",
+      "arena": "Pitt Meadows Arena Complex Ram Red"
+    },
+    {
       "id": 1011151,
       "number": "U13L4230",
       "date": "2026-12-07",
@@ -10971,10 +10988,10 @@
       "homeTeamName": "VANCOUVER FEMALE IHA U13 C3",
       "awayTeamId": 177636,
       "awayTeamName": "BURNABY FEMALE IHA U13 C3",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 2,
+      "awayScore": 5,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Hillcrest Centre Arena"
     },
     {
@@ -10988,10 +11005,10 @@
       "homeTeamName": "RICHMOND RAVENS U13 C1",
       "awayTeamId": 177648,
       "awayTeamName": "CHILLIWACK MHA FEMALE U13 C1",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 1,
+      "awayScore": 4,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Richmond Ice Centre Coliseum"
     },
     {
@@ -11005,10 +11022,10 @@
       "homeTeamName": "WHISTLER MHA FEMALE U13 C1",
       "awayTeamId": 177631,
       "awayTeamName": "TRI CITIES FEMALE IHA U13 C4",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 3,
+      "awayScore": 4,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Meadow Park Sports Centre"
     },
     {
@@ -11022,10 +11039,10 @@
       "homeTeamName": "TRI CITIES FEMALE IHA U13 C1",
       "awayTeamId": 177646,
       "awayTeamName": "TRI CITIES FEMALE IHA U13 C2",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 0,
+      "awayScore": 3,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Planet Ice Coquitlam 1 Mars"
     },
     {
@@ -11265,23 +11282,6 @@
       "decidedBy": null,
       "status": "final",
       "arena": "Planet Ice Coquitlam 2 Pluto"
-    },
-    {
-      "id": 1011269,
-      "number": "U13L4817",
-      "date": "2026-11-23",
-      "startTime": "2026-11-24T01:45:00.000Z",
-      "groupId": 7006,
-      "groupName": "Red Flight",
-      "homeTeamId": 223853,
-      "homeTeamName": "MEADOW RIDGE FEMALE MHA U13 C2",
-      "awayTeamId": 220148,
-      "awayTeamName": "WHISTLER MHA FEMALE U13 C1",
-      "homeScore": null,
-      "awayScore": null,
-      "decidedBy": null,
-      "status": "awaiting",
-      "arena": "Planet Ice Maple Ridge 1 Cam Neely"
     },
     {
       "id": 1011172,
@@ -13761,10 +13761,10 @@
       "homeTeamName": "PORT MOODY AHA U13 C1",
       "awayTeamId": 178366,
       "awayTeamName": "PORT MOODY AHA U13 C2",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 7,
+      "awayScore": 3,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Port Moody Recreation Complex 1"
     },
     {
@@ -13778,10 +13778,10 @@
       "homeTeamName": "COQUITLAM MHA U13 C2",
       "awayTeamId": 178353,
       "awayTeamName": "RIDGE MEADOWS MHA U13 C3",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 0,
+      "awayScore": 5,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Poirier Sport & Leisure Complex 1"
     },
     {
@@ -13795,10 +13795,10 @@
       "homeTeamName": "RIDGE MEADOWS MHA U13 C1",
       "awayTeamId": 178352,
       "awayTeamName": "RIDGE MEADOWS MHA U13 C4",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 12,
+      "awayScore": 3,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Pitt Meadows Arena Complex Jeep Blue"
     },
     {
@@ -24479,10 +24479,10 @@
       "homeTeamName": "PCEHL U13 SEA TO SKY REIGN",
       "awayTeamId": 187467,
       "awayTeamName": "PCEHL U13 FRASER FURY",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 1,
+      "awayScore": 2,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Harry Jerome Recreative Centre Rink"
     },
     {
@@ -24496,10 +24496,10 @@
       "homeTeamName": "PCEHL U13 FORCE",
       "awayTeamId": 187943,
       "awayTeamName": "PCEHL U13 FNVE MOUNTAINEERS",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 2,
+      "awayScore": 4,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Poirier Sport & Leisure Complex 1"
     },
     {
@@ -24513,10 +24513,10 @@
       "homeTeamName": "PCEHL U13 FRASER VALLEY APEX",
       "awayTeamId": 187963,
       "awayTeamName": "PCEHL U13 BURNABY WINTER CLUB",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 2,
+      "awayScore": 2,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Summit Centre West Rink"
     },
     {
@@ -24530,10 +24530,10 @@
       "homeTeamName": "PCEHL U13 WEST VALLEY WRANGLERS",
       "awayTeamId": 187964,
       "awayTeamName": "PCEHL U13 NORTH SHORE WINTER CLUB",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 4,
+      "awayScore": 6,
       "decidedBy": null,
-      "status": "awaiting",
+      "status": "final",
       "arena": "The Arenas at LEC 1"
     },
     {
@@ -30810,10 +30810,10 @@
       "homeTeamName": "BURNABY MHA U13 C6",
       "awayTeamId": 178375,
       "awayTeamName": "NEW WESTMINSTER MHA U13 C2",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 3,
+      "awayScore": 3,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Kensington Arena"
     },
     {
@@ -30827,10 +30827,10 @@
       "homeTeamName": "RICHMOND JETS MHA U13 C4",
       "awayTeamId": 178374,
       "awayTeamName": "NEW WESTMINSTER MHA U13 C1",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 6,
+      "awayScore": 1,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Richmond Olympic Oval North"
     },
     {
@@ -30844,10 +30844,10 @@
       "homeTeamName": "VANCOUVER THUNDERBIRD MHA U13 C8",
       "awayTeamId": 178328,
       "awayTeamName": "RICHMOND JETS MHA U13 C3",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 5,
+      "awayScore": 6,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Richmond Olympic Oval South "
     },
     {
@@ -30861,10 +30861,10 @@
       "homeTeamName": "BURNABY MHA U13 C4",
       "awayTeamId": 178346,
       "awayTeamName": "VANCOUVER THUNDERBIRD MHA U13 C4",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 1,
+      "awayScore": 4,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Kensington Arena"
     },
     {
@@ -30878,10 +30878,10 @@
       "homeTeamName": "NEW WESTMINSTER MHA U13 C2",
       "awayTeamId": 178340,
       "awayTeamName": "VANCOUVER MHA U13 C3",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 7,
+      "awayScore": 13,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Queens Park Arena 1"
     },
     {
@@ -37994,10 +37994,10 @@
       "homeTeamName": "RIDGE MEADOWS MHA (1) U13 A3 TIER 3",
       "awayTeamId": 178152,
       "awayTeamName": "VANCOUVER THUNDERBIRD MHA (1) U13 A3 TIER 3",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 2,
+      "awayScore": 2,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Planet Ice Maple Ridge 2"
     },
     {
@@ -38011,10 +38011,10 @@
       "homeTeamName": "SOUTH DELTA MHA (2) U13 A3 TIER 4 STORM",
       "awayTeamId": 178194,
       "awayTeamName": "BURNABY MHA (1) U13 A2 TIER 2",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 1,
+      "awayScore": 2,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Planet Ice Delta International"
     },
     {
@@ -38028,10 +38028,10 @@
       "homeTeamName": "NORTH DELTA MHA (2) U13 A1 TIER 2 SUN DEVILS",
       "awayTeamId": 178162,
       "awayTeamName": "PORT MOODY AHA (2) U13 A1 TIER 2",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 3,
+      "awayScore": 4,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Sungod Recreation Centre"
     },
     {
@@ -38045,10 +38045,10 @@
       "homeTeamName": "CLOVERDALE MHA (1) U13 A2 TIER 2",
       "awayTeamId": 178183,
       "awayTeamName": "BURNABY WINTER CLUB (1) U13 A2 TIER 2",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 4,
+      "awayScore": 8,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Cloverdale Arena"
     },
     {
@@ -38062,10 +38062,10 @@
       "homeTeamName": "NORTH VANCOUVER MHA (1) U13 A1 TIER 1",
       "awayTeamId": 178154,
       "awayTeamName": "SQUAMISH MHA (3) U13 TIER 3 A1",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 3,
+      "awayScore": 2,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Harry Jerome Recreative Centre Rink"
     },
     {
@@ -38079,10 +38079,10 @@
       "homeTeamName": "SURREY MHA (2) U13 A2 TIER 3 THUNDER",
       "awayTeamId": 178195,
       "awayTeamName": "ABBOTSFORD MHA (1) U13 A3 TIER 3 HAWKS",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 1,
+      "awayScore": 8,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "North Surrey Sport & Ice Complex Rink #1"
     },
     {
@@ -38096,10 +38096,10 @@
       "homeTeamName": "ABBOTSFORD MHA (1) U13 A1 TIER 1 HAWKS",
       "awayTeamId": 178178,
       "awayTeamName": "COQUITLAM MHA (1) U13 A1 TIER 1",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 2,
+      "awayScore": 0,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Summit Centre West Rink"
     },
     {
@@ -38113,10 +38113,10 @@
       "homeTeamName": "BURNABY WINTER CLUB (1) U13 A1 TIER 1",
       "awayTeamId": 178158,
       "awayTeamName": "RIDGE MEADOWS MHA (1) U13 A1 TIER 1",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 6,
+      "awayScore": 6,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Burnaby Winter Club Main"
     },
     {
@@ -38130,10 +38130,10 @@
       "homeTeamName": "NORTH VANCOUVER MHA (1) U13 A3 TIER 3",
       "awayTeamId": 178145,
       "awayTeamName": "RICHMOND JETS MHA (1) U13 A3 TIER 3",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 3,
+      "awayScore": 3,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Harry Jerome Recreative Centre Rink"
     },
     {
@@ -38147,10 +38147,10 @@
       "homeTeamName": "EYH 12UA1 Jr. Silvertips (PCAHA U13 A1)",
       "awayTeamId": 178176,
       "awayTeamName": "NEW WESTMINSTER MHA (3) U13 A1 TIER 3",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 2,
+      "awayScore": 2,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Angel of the Winds Arena Community"
     },
     {
@@ -38164,10 +38164,10 @@
       "homeTeamName": "SUNSHINE COAST MHA (3) U13 A1 TIER 3 BLUES",
       "awayTeamId": 178188,
       "awayTeamName": "ARBUTUS CLUB (3) U13 A1 TIER 3",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 2,
+      "awayScore": 6,
       "decidedBy": null,
-      "status": "awaiting",
+      "status": "final",
       "arena": "Gibsons & Area Community Centre"
     },
     {
@@ -38181,10 +38181,10 @@
       "homeTeamName": "COQUITLAM MHA (1) U13 A3 TIER 3",
       "awayTeamId": 178172,
       "awayTeamName": "NORTH SHORE WINTER CLUB MHA (1) U13 A3 TIER 3",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 2,
+      "awayScore": 1,
       "decidedBy": null,
-      "status": "awaiting",
+      "status": "final",
       "arena": "Poirier Sport & Leisure Complex 1"
     },
     {
@@ -38198,10 +38198,10 @@
       "homeTeamName": "EYH 12UA2 Jr. Silvertips (PCAHA U13 A2)",
       "awayTeamId": 178161,
       "awayTeamName": "PORT MOODY AHA (2) U13 A2 TIER 3",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 3,
+      "awayScore": 5,
       "decidedBy": null,
-      "status": "awaiting",
+      "status": "final",
       "arena": "Angel of the Winds Arena Community"
     },
     {
@@ -43310,10 +43310,10 @@
       "homeTeamName": "CAMPBELL RIVER MHA (2) U13 FEMALE C1 HURRICANES",
       "awayTeamId": 177632,
       "awayTeamName": "ABBOTSFORD FEMALE HA U13 C1",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 2,
+      "awayScore": 1,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Matsqui Recreation Centre"
     },
     {
@@ -43327,10 +43327,10 @@
       "homeTeamName": "SURREY FEMALE HA U13 C1",
       "awayTeamId": 177638,
       "awayTeamName": "NORTH SHORE FEMALE IHA U13 C1",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 4,
+      "awayScore": 0,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "MSA Arena"
     },
     {
@@ -43516,10 +43516,10 @@
       "homeTeamName": "CAMPBELL RIVER MHA (2) U13 FEMALE C2 HURRICANES",
       "awayTeamId": 226778,
       "awayTeamName": "KAMLOOPS MHA (1) U13 FEMALE REC #2",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 3,
+      "awayScore": 4,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "MSA Arena"
     },
     {
@@ -43533,10 +43533,10 @@
       "homeTeamName": "NORTH SHORE FEMALE IHA U13 C2",
       "awayTeamId": 177630,
       "awayTeamName": "ABBOTSFORD FEMALE HA U13 C2",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 3,
+      "awayScore": 2,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Matsqui Recreation Centre"
     },
     {
