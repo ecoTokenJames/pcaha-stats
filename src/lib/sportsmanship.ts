@@ -14,3 +14,20 @@ export function showsSportsmanship(teams: Pick<TeamStanding, "sportsmanshipPoint
 }
 
 export const SPORTSMANSHIP_TITLE = "Sportsmanship points";
+
+/** Show penalty-minute columns when the table has any (leagues without game sheets have none). */
+export function showsPenaltyMinutes(teams: Pick<TeamStanding, "pim">[]): boolean {
+  return teams.some((t) => (t.pim ?? 0) > 0);
+}
+
+/** Penalty minutes per game, one decimal ("–" before a team has played) */
+export function pimPerGame(t: Pick<TeamStanding, "pim" | "gamesPlayed">): string {
+  return t.gamesPlayed > 0 ? (t.pim / t.gamesPlayed).toFixed(1) : "–";
+}
+
+/** The line under a table explaining its short column names */
+export function columnLegend(sp: boolean, pim: boolean): string {
+  return [sp && "SP = sportsmanship points.", pim && "PIM = penalty minutes (PIM/GP per game)."]
+    .filter(Boolean)
+    .join(" ");
+}
