@@ -4,6 +4,7 @@ import { useMemo } from "react";
 import type { GameView, PlayerStat, TeamStanding } from "@/lib/data";
 import { GamesList } from "./GamesList";
 import { TeamName } from "./TeamName";
+import { PlayerName } from "./PlayerName";
 import { columnLegend, showsPenaltyMinutes, showsSportsmanship, SPORTSMANSHIP_TITLE } from "@/lib/sportsmanship";
 
 /** Just the player fields this page shows */
@@ -231,9 +232,7 @@ export function TournamentDetail({
                         {player.number > 0 ? player.number : "—"}
                       </td>
                       <td className="px-1 sm:px-2 py-1.5 sm:py-2 text-left">
-                        <span className="font-medium text-gray-900">
-                          {player.name}
-                        </span>
+                        <PlayerName id={player.participantId} name={player.name} />
                         {player.position && (
                           <span className="text-[11px] sm:text-xs text-gray-500 ml-0.5">
                             ({player.position})

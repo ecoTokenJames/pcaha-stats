@@ -1,4 +1,5 @@
 import type { PlayerStat } from "@/lib/data";
+import { PlayerName } from "./PlayerName";
 
 export function TeamRosterTable({ players }: { players: PlayerStat[] }) {
   return (
@@ -63,9 +64,7 @@ export function TeamRosterTable({ players }: { players: PlayerStat[] }) {
                   </td>
                   {/* Pinned while the stats scroll sideways on phones */}
                   <td className="sticky left-0 z-10 bg-inherit px-1.5 sm:px-2 py-2 text-left leading-tight sm:whitespace-nowrap">
-                    <span className="font-medium text-gray-900">
-                      {player.name}
-                    </span>
+                    <PlayerName id={player.participantId} name={player.name} />
                     {player.position && (
                       <span className="text-xs text-gray-500 ml-1">
                         ({player.position})

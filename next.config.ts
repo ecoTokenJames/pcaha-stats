@@ -20,6 +20,16 @@ const nextConfig: NextConfig = {
   outputFileTracingIncludes: {
     "/api/chat": ["./data/**/*", "./scraper/hidden-players.json", "./scraper/player-fixes.json"],
     // Past seasons' pages are built on first visit, from their packaged data
+    // Player career pages read this season, the packed history and past seasons' standings
+    "/players/**": [
+      "./data/players/**/*",
+      "./data/history/**/*",
+      "./data/standings/**/*",
+      "./data/meta/**/*",
+      "./data/seasons/**/*",
+      "./scraper/hidden-players.json",
+      "./scraper/player-fixes.json",
+    ],
     "/seasons/**": [
       "./data/meta/**/*",
       "./data/seasons/**/*",

@@ -2,6 +2,7 @@
 
 import { useState, useMemo } from "react";
 import { BRAND_TEXT, levelUpLink } from "./LevelUpAd";
+import { PlayerName } from "./PlayerName";
 
 type StatCategory = "points" | "goals" | "assists" | "pim";
 
@@ -216,7 +217,7 @@ export function LeadersTable({
                   <td className="px-1.5 sm:px-2 py-2 text-center text-gray-500 font-medium">{i + 1}</td>
                   {/* Pinned on phones; the team goes under the name there instead of its own column */}
                   <td className="sticky left-0 z-10 bg-inherit px-1.5 sm:px-2 py-2 text-left leading-tight sm:whitespace-nowrap">
-                    <span className="font-medium text-gray-900">{player.name}</span>
+                    <PlayerName id={player.id} name={player.name} />
                     {player.number > 0 && (
                       <span className="text-gray-500 text-xs ml-1">#{player.number}</span>
                     )}
