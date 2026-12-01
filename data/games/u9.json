@@ -184,7 +184,7 @@
       "homeScore": null,
       "awayScore": null,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "postponed",
       "arena": "Cloverdale Sport & Ice Complex 1-Blue"
     },
     {
@@ -1257,23 +1257,6 @@
       "decidedBy": null,
       "status": "postponed",
       "arena": "Canlan Ice Sports Langley Twin Rinks 1"
-    },
-    {
-      "id": 1032132,
-      "number": "U9L6634",
-      "date": "2027-02-14",
-      "startTime": "2027-02-14T14:45:00.000Z",
-      "groupId": 7014,
-      "groupName": "Minor",
-      "homeTeamId": 177987,
-      "homeTeamName": "LANGLEY MHA U9 C4",
-      "awayTeamId": 178028,
-      "awayTeamName": "SOUTH DELTA MHA U9 C4",
-      "homeScore": null,
-      "awayScore": null,
-      "decidedBy": null,
-      "status": "postponed",
-      "arena": "The Arenas at LEC 1"
     },
     {
       "id": 1032134,
@@ -2379,6 +2362,23 @@
       "decidedBy": null,
       "status": "scheduled",
       "arena": "Canlan Ice Sports Langley Twin Rinks 1"
+    },
+    {
+      "id": 1032132,
+      "number": "U9L6634",
+      "date": "2027-01-24",
+      "startTime": "2027-01-24T14:45:00.000Z",
+      "groupId": 7014,
+      "groupName": "Minor",
+      "homeTeamId": 177987,
+      "homeTeamName": "LANGLEY MHA U9 C4",
+      "awayTeamId": 178028,
+      "awayTeamName": "SOUTH DELTA MHA U9 C4",
+      "homeScore": null,
+      "awayScore": null,
+      "decidedBy": null,
+      "status": "scheduled",
+      "arena": "The Arenas at LEC 1"
     },
     {
       "id": 1032177,
@@ -3686,7 +3686,7 @@
       "homeScore": null,
       "awayScore": null,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "postponed",
       "arena": "Surrey Sport & Leisure Centre Arena 1"
     },
     {
@@ -6004,6 +6004,23 @@
       "arena": "Port Coquitlam Community Centre Arena 3"
     },
     {
+      "id": 1044136,
+      "number": "U9L4100",
+      "date": "2026-12-05",
+      "startTime": "2026-12-05T17:45:00.000Z",
+      "groupId": 6995,
+      "groupName": "Gold Flight - West",
+      "homeTeamId": 177570,
+      "homeTeamName": "NORTH SHORE WINTER CLUB MHA FEMALE U9 C1",
+      "awayTeamId": 231134,
+      "awayTeamName": "BURNABY FEMALE IHA U9 C4",
+      "homeScore": null,
+      "awayScore": null,
+      "decidedBy": null,
+      "status": "scheduled",
+      "arena": "North Shore Winter Club Small Rink"
+    },
+    {
       "id": 1044149,
       "number": "U9L4102",
       "date": "2026-12-05",
@@ -6070,23 +6087,6 @@
       "decidedBy": null,
       "status": "scheduled",
       "arena": "Chilliwack Coliseum 1 Blue"
-    },
-    {
-      "id": 1044136,
-      "number": "U9L4100",
-      "date": "2026-12-05",
-      "startTime": "2026-12-05T14:45:00.000Z",
-      "groupId": 6995,
-      "groupName": "Gold Flight - West",
-      "homeTeamId": 177570,
-      "homeTeamName": "NORTH SHORE WINTER CLUB MHA FEMALE U9 C1",
-      "awayTeamId": 231134,
-      "awayTeamName": "BURNABY FEMALE IHA U9 C4",
-      "homeScore": null,
-      "awayScore": null,
-      "decidedBy": null,
-      "status": "scheduled",
-      "arena": "North Shore Winter Club Small Rink"
     }
   ],
   "201219": [
@@ -16286,6 +16286,23 @@
       "arena": "PNE Agrodome"
     },
     {
+      "id": 1041804,
+      "number": "U9L8018",
+      "date": "2027-01-23",
+      "startTime": "2027-01-23T15:30:00.000Z",
+      "groupId": 7034,
+      "groupName": "Blue Major",
+      "homeTeamId": 177995,
+      "homeTeamName": "RICHMOND JETS MHA U9 C2",
+      "awayTeamId": 178072,
+      "awayTeamName": "NEW WESTMINSTER MHA U9 C1",
+      "homeScore": null,
+      "awayScore": null,
+      "decidedBy": null,
+      "status": "scheduled",
+      "arena": "Richmond Ice Centre Forum"
+    },
+    {
       "id": 1041781,
       "number": "U9L8434",
       "date": "2027-01-23",
@@ -16932,6 +16949,23 @@
       "arena": "Rosemary Brown Recreation Centre A"
     },
     {
+      "id": 1041740,
+      "number": "U9L8402",
+      "date": "2027-01-02",
+      "startTime": "2027-01-02T20:30:00.000Z",
+      "groupId": 7035,
+      "groupName": "Gold Minor",
+      "homeTeamId": 178073,
+      "homeTeamName": "NEW WESTMINSTER MHA U9 C3",
+      "awayTeamId": 177999,
+      "awayTeamName": "VANCOUVER MHA U9 C6",
+      "homeScore": null,
+      "awayScore": null,
+      "decidedBy": null,
+      "status": "scheduled",
+      "arena": "Queens Park Arena 1"
+    },
+    {
       "id": 1041838,
       "number": "U9L8050",
       "date": "2026-12-20",
@@ -17316,23 +17350,6 @@
       "homeTeamName": "RICHMOND JETS MHA U9 C1",
       "awayTeamId": 178109,
       "awayTeamName": "ARBUTUS CLUB U9 C1",
-      "homeScore": null,
-      "awayScore": null,
-      "decidedBy": null,
-      "status": "scheduled",
-      "arena": "Richmond Ice Centre Forum"
-    },
-    {
-      "id": 1041804,
-      "number": "U9L8018",
-      "date": "2026-12-12",
-      "startTime": "2026-12-12T15:30:00.000Z",
-      "groupId": 7034,
-      "groupName": "Blue Major",
-      "homeTeamId": 177995,
-      "homeTeamName": "RICHMOND JETS MHA U9 C2",
-      "awayTeamId": 178072,
-      "awayTeamName": "NEW WESTMINSTER MHA U9 C1",
       "homeScore": null,
       "awayScore": null,
       "decidedBy": null,
@@ -17741,10 +17758,10 @@
       "homeTeamName": "VANCOUVER THUNDERBIRD MHA U9 C9",
       "awayTeamId": 177992,
       "awayTeamName": "VANCOUVER THUNDERBIRD MHA U9 C10",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 0,
+      "awayScore": 0,
       "decidedBy": null,
-      "status": "awaiting",
+      "status": "final",
       "arena": "Kitsilano Community Centre Kitsilano Rink"
     },
     {
@@ -17984,23 +18001,6 @@
       "decidedBy": null,
       "status": "final",
       "arena": "Richmond Ice Centre Coliseum"
-    },
-    {
-      "id": 1041740,
-      "number": "U9L8402",
-      "date": "2026-11-28",
-      "startTime": "2026-11-28T20:30:00.000Z",
-      "groupId": 7035,
-      "groupName": "Gold Minor",
-      "homeTeamId": 178073,
-      "homeTeamName": "NEW WESTMINSTER MHA U9 C3",
-      "awayTeamId": 177999,
-      "awayTeamName": "VANCOUVER MHA U9 C6",
-      "homeScore": null,
-      "awayScore": null,
-      "decidedBy": null,
-      "status": "awaiting",
-      "arena": "Queens Park Arena 1"
     },
     {
       "id": 1041869,

@@ -4799,6 +4799,17 @@
       },
       {
         "rank": 2,
+        "teamId": 178007,
+        "teamName": "VANCOUVER THUNDERBIRD MHA U9 C9",
+        "teamShortName": "VANCOUVER THUNDERBIRD U9 C9",
+        "teamLogoUrl": "https://d1yykh3c16sa22.cloudfront.net/organizations/1ebb6707-76aa-6a00-b380-068fc9a36a40/logos/1ebc017f-4508-671e-aac5-0255dd204abc.gif",
+        "gamesPlayed": 1,
+        "sportsmanshipPoints": null,
+        "groupName": "Gold Minor",
+        "groupId": 7035
+      },
+      {
+        "rank": 2,
         "teamId": 178110,
         "teamName": "BURNABY MHA U9 C3",
         "teamShortName": "BURNABY U9 C3",
@@ -4831,7 +4842,18 @@
         "groupId": 7035
       },
       {
-        "rank": 10,
+        "rank": 2,
+        "teamId": 177992,
+        "teamName": "VANCOUVER THUNDERBIRD MHA U9 C10",
+        "teamShortName": "VANCOUVER THUNDERBIRD U9 C10",
+        "teamLogoUrl": "https://d1yykh3c16sa22.cloudfront.net/organizations/1ebb6707-76aa-6a00-b380-068fc9a36a40/logos/1ebc017f-4508-671e-aac5-0255dd204abc.gif",
+        "gamesPlayed": 1,
+        "sportsmanshipPoints": null,
+        "groupName": "Gold Minor",
+        "groupId": 7035
+      },
+      {
+        "rank": 12,
         "teamId": 177999,
         "teamName": "VANCOUVER MHA U9 C6",
         "teamShortName": "VANCOUVER U9 C6",
@@ -4842,33 +4864,11 @@
         "groupId": 7035
       },
       {
-        "rank": 10,
+        "rank": 12,
         "teamId": 178073,
         "teamName": "NEW WESTMINSTER MHA U9 C3",
         "teamShortName": "NEW WESTMINSTER U9 C3",
         "teamLogoUrl": "https://d1yykh3c16sa22.cloudfront.net/teams/1f022035-6e50-68ea-8832-0666a1a64601/logos/1f022035-6e28-64ee-9827-0666a1a64601.png",
-        "gamesPlayed": 0,
-        "sportsmanshipPoints": null,
-        "groupName": "Gold Minor",
-        "groupId": 7035
-      },
-      {
-        "rank": 10,
-        "teamId": 178007,
-        "teamName": "VANCOUVER THUNDERBIRD MHA U9 C9",
-        "teamShortName": "VANCOUVER THUNDERBIRD U9 C9",
-        "teamLogoUrl": "https://d1yykh3c16sa22.cloudfront.net/organizations/1ebb6707-76aa-6a00-b380-068fc9a36a40/logos/1ebc017f-4508-671e-aac5-0255dd204abc.gif",
-        "gamesPlayed": 0,
-        "sportsmanshipPoints": null,
-        "groupName": "Gold Minor",
-        "groupId": 7035
-      },
-      {
-        "rank": 10,
-        "teamId": 177992,
-        "teamName": "VANCOUVER THUNDERBIRD MHA U9 C10",
-        "teamShortName": "VANCOUVER THUNDERBIRD U9 C10",
-        "teamLogoUrl": "https://d1yykh3c16sa22.cloudfront.net/organizations/1ebb6707-76aa-6a00-b380-068fc9a36a40/logos/1ebc017f-4508-671e-aac5-0255dd204abc.gif",
         "gamesPlayed": 0,
         "sportsmanshipPoints": null,
         "groupName": "Gold Minor",

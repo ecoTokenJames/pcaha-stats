@@ -3721,10 +3721,10 @@
       "homeTeamName": "ABBOTSFORD MHA U13 C1",
       "awayTeamId": 178391,
       "awayTeamName": "ABBOTSFORD MHA U13 C4",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 3,
+      "awayScore": 0,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Abbotsford Recreation Centre 1"
     },
     {
@@ -10903,10 +10903,10 @@
       "homeTeamName": "VANCOUVER FEMALE IHA U13 C1",
       "awayTeamId": 177643,
       "awayTeamName": "SURREY FEMALE HA U13 C1",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 3,
+      "awayScore": 3,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "PNE Agrodome"
     },
     {
@@ -10920,10 +10920,10 @@
       "homeTeamName": "TRI CITIES FEMALE IHA U13 C1",
       "awayTeamId": 177638,
       "awayTeamName": "NORTH SHORE FEMALE IHA U13 C1",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 2,
+      "awayScore": 4,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Planet Ice Coquitlam 2 Pluto"
     },
     {
@@ -10937,10 +10937,10 @@
       "homeTeamName": "MEADOW RIDGE FEMALE MHA U13 C1",
       "awayTeamId": 177632,
       "awayTeamName": "ABBOTSFORD FEMALE HA U13 C1",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 3,
+      "awayScore": 2,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Planet Ice Maple Ridge 1 Cam Neely"
     },
     {
@@ -10954,10 +10954,10 @@
       "homeTeamName": "LANGLEY GIRLS IHA U13 C1",
       "awayTeamId": 177644,
       "awayTeamName": "NORTH SHORE FEMALE IHA U13 C2",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 0,
+      "awayScore": 3,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Canlan Ice Sports Langley Twin Rinks 2"
     },
     {
@@ -10971,10 +10971,10 @@
       "homeTeamName": "VANCOUVER FEMALE IHA U13 C3",
       "awayTeamId": 177630,
       "awayTeamName": "ABBOTSFORD FEMALE HA U13 C2",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 1,
+      "awayScore": 0,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "PNE Agrodome"
     },
     {
@@ -13727,10 +13727,10 @@
       "homeTeamName": "COQUITLAM MHA U13 C3",
       "awayTeamId": 178376,
       "awayTeamName": "COQUITLAM MHA U13 C2",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 4,
+      "awayScore": 6,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Planet Ice Coquitlam 3 Venus"
     },
     {
@@ -13744,10 +13744,10 @@
       "homeTeamName": "RIDGE MEADOWS MHA U13 C4",
       "awayTeamId": 178356,
       "awayTeamName": "RIDGE MEADOWS MHA U13 C5",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 2,
+      "awayScore": 5,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Pitt Meadows Arena Complex Jeep Blue"
     },
     {
@@ -20599,10 +20599,10 @@
       "homeTeamName": "SQUAMISH MHA U13 C1",
       "awayTeamId": 178361,
       "awayTeamName": "NORTH VANCOUVER MHA U13 C1",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 5,
+      "awayScore": 4,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Brennan Park Arena"
     },
     {
@@ -24462,10 +24462,10 @@
       "homeTeamName": "PCEHL U13 VANCOUVER ORCAS",
       "awayTeamId": 186602,
       "awayTeamName": "PCEHL U13 SOUTH FRASER ALLIANCE",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 4,
+      "awayScore": 7,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Kitsilano Community Centre Kitsilano Rink"
     },
     {
@@ -30793,10 +30793,10 @@
       "homeTeamName": "VANCOUVER THUNDERBIRD MHA U13 C3",
       "awayTeamId": 178343,
       "awayTeamName": "VANCOUVER MHA U13 C4",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 6,
+      "awayScore": 2,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Kitsilano Community Centre Kitsilano Rink"
     },
     {
@@ -36845,6 +36845,23 @@
       "arena": "Port Moody Recreation Complex 1"
     },
     {
+      "id": 1024203,
+      "number": "U13L1602",
+      "date": "2026-12-07",
+      "startTime": "2026-12-08T02:00:00.000Z",
+      "groupId": 6978,
+      "groupName": "Flight 3",
+      "homeTeamId": 178188,
+      "homeTeamName": "ARBUTUS CLUB (3) U13 A1 TIER 3",
+      "awayTeamId": 178160,
+      "awayTeamName": "PORT COQUITLAM MHA (2) U13 A1 TIER 2",
+      "homeScore": null,
+      "awayScore": null,
+      "decidedBy": null,
+      "status": "scheduled",
+      "arena": "Arbutus Club Ice Rink"
+    },
+    {
       "id": 1024135,
       "number": "U13L1335",
       "date": "2026-12-07",
@@ -37389,23 +37406,6 @@
       "arena": "North Shore Winter Club Main Rink"
     },
     {
-      "id": 1024203,
-      "number": "U13L1602",
-      "date": "2026-12-04",
-      "startTime": "2026-12-05T01:15:00.000Z",
-      "groupId": 6978,
-      "groupName": "Flight 3",
-      "homeTeamId": 178188,
-      "homeTeamName": "ARBUTUS CLUB (3) U13 A1 TIER 3",
-      "awayTeamId": 178160,
-      "awayTeamName": "PORT COQUITLAM MHA (2) U13 A1 TIER 2",
-      "homeScore": null,
-      "awayScore": null,
-      "decidedBy": null,
-      "status": "scheduled",
-      "arena": "Arbutus Club Ice Rink"
-    },
-    {
       "id": 1024085,
       "number": "U13L1928",
       "date": "2026-12-04",
@@ -37875,10 +37875,10 @@
       "homeTeamName": "ABBOTSFORD MHA (1) U13 A3 TIER 3 HAWKS",
       "awayTeamId": 178180,
       "awayTeamName": "CHILLIWACK MHA (1) U13 A3 TIER 3 JR BRUINS",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 4,
+      "awayScore": 5,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "MSA Arena"
     },
     {
@@ -37892,10 +37892,10 @@
       "homeTeamName": "CLOVERDALE MHA (1) U13 A1 TIER 1",
       "awayTeamId": 178135,
       "awayTeamName": "LANGLEY MHA (1) U13 A1 TIER 1 EAGLES",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 5,
+      "awayScore": 3,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Cloverdale Arena"
     },
     {
@@ -37909,10 +37909,10 @@
       "homeTeamName": "PORT MOODY AHA (2) U13 A1 TIER 2",
       "awayTeamId": 178148,
       "awayTeamName": "VANCOUVER THUNDERBIRD MHA (1) U13 A2 TIER 2",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 5,
+      "awayScore": 2,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Port Moody Recreation Complex 1"
     },
     {
@@ -37926,10 +37926,10 @@
       "homeTeamName": "SEMIAHMOO MHA (1) U13 A3 TIER 3",
       "awayTeamId": 178149,
       "awayTeamName": "SURREY MHA (2) U13 A1 TIER 2 THUNDER",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 3,
+      "awayScore": 5,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Centennial Arena Centennial"
     },
     {
@@ -37943,10 +37943,10 @@
       "homeTeamName": "VANCOUVER MHA (2) U13 A1 TIER 2",
       "awayTeamId": 178197,
       "awayTeamName": "ABBOTSFORD MHA (1) U13 A1 TIER 1 HAWKS",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 3,
+      "awayScore": 8,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Britannia Community Centre"
     },
     {
@@ -37960,10 +37960,10 @@
       "homeTeamName": "NORTH SHORE WINTER CLUB MHA (1) U13 A3 TIER 3",
       "awayTeamId": 178159,
       "awayTeamName": "PORT COQUITLAM MHA (2) U13 A2 TIER 3",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 5,
+      "awayScore": 3,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "North Shore Winter Club Main Rink"
     },
     {
@@ -37977,10 +37977,10 @@
       "homeTeamName": "NORTH DELTA MHA (2) U13 A1 TIER 2 SUN DEVILS",
       "awayTeamId": 178160,
       "awayTeamName": "PORT COQUITLAM MHA (2) U13 A1 TIER 2",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 4,
+      "awayScore": 1,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Sungod Recreation Centre"
     },
     {

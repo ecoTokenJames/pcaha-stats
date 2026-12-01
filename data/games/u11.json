@@ -2056,7 +2056,7 @@
       "homeScore": null,
       "awayScore": null,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "postponed",
       "arena": "Tilbury Ice"
     },
     {
@@ -3775,7 +3775,7 @@
       "homeScore": null,
       "awayScore": null,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "postponed",
       "arena": "Sardis Sports Complex SSC2"
     },
     {
@@ -9084,10 +9084,10 @@
       "homeTeamName": "TRI CITIES FEMALE IHA U11 C5",
       "awayTeamId": 177620,
       "awayTeamName": "MEADOW RIDGE FEMALE MHA U11 C1",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 0,
+      "awayScore": 16,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Planet Ice Coquitlam 1 Mars"
     },
     {
@@ -16774,10 +16774,10 @@
       "homeTeamName": "NORTH VANCOUVER MHA U11 C4",
       "awayTeamId": 221805,
       "awayTeamName": "NORTH VANCOUVER MHA U11 C6",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 1,
+      "awayScore": 4,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Canlan Ice Sports North Shore 2 Blue"
     },
     {
@@ -24786,10 +24786,10 @@
       "homeTeamName": "BURNABY WINTER CLUB U11 A2",
       "awayTeamId": 178274,
       "awayTeamName": "NORTH VANCOUVER MHA U11 A1",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 2,
+      "awayScore": 4,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Burnaby Winter Club Main"
     },
     {
@@ -24803,10 +24803,10 @@
       "homeTeamName": "CHILLIWACK MHA U11 A3 JR BRUINS",
       "awayTeamId": 178229,
       "awayTeamName": "SEMIAHMOO MHA U11 A4",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 7,
+      "awayScore": 1,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Sardis Sports Complex SSC3"
     },
     {
@@ -24820,10 +24820,10 @@
       "homeTeamName": "ABBOTSFORD MHA U11 A2 HAWKS",
       "awayTeamId": 178280,
       "awayTeamName": "NORTH DELTA MHA U11 A1 SUN DEVILS",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 3,
+      "awayScore": 4,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "MSA Arena"
     },
     {
@@ -24837,10 +24837,10 @@
       "homeTeamName": "LANGLEY MHA U11 A1 EAGLES",
       "awayTeamId": 178263,
       "awayTeamName": "SOUTH DELTA MHA U11 A1 STORM",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 11,
+      "awayScore": 1,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "The Arenas at LEC 1"
     },
     {
@@ -24854,10 +24854,10 @@
       "homeTeamName": "PORT MOODY AHA U11 A1",
       "awayTeamId": 216437,
       "awayTeamName": "SNO-KING JR. THUNDERBIRDS 10U A (PCAHA U11 A1)",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 4,
+      "awayScore": 8,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Port Moody Recreation Complex 1"
     },
     {
@@ -24871,10 +24871,10 @@
       "homeTeamName": "CLOVERDALE MHA U11 A4",
       "awayTeamId": 221100,
       "awayTeamName": "EYH 10UA2 Jr. Silvertips (PNAHA/PCAHA U11 A2)",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 10,
+      "awayScore": 2,
       "decidedBy": null,
-      "status": "scheduled",
+      "status": "final",
       "arena": "Cloverdale Sport & Ice Complex 2-Red"
     },
     {

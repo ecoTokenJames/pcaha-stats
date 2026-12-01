@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-01T00:44:14.563Z",
+  "timestamp": "2026-12-01T12:22:48.884Z",
   "season": "2026-27",
   "divisionsScraped": [
     "U9",
@@ -15,6 +15,6 @@
   ],
   "schedulesProcessed": 194,
   "standingsTeams": 2711,
-  "elapsedSeconds": 131.3,
+  "elapsedSeconds": 335.5,
   "standingsOnly": false
 }
