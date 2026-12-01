@@ -26548,23 +26548,6 @@
       "arena": "North Surrey Sport & Ice Complex Rink #2"
     },
     {
-      "id": 1024718,
-      "number": "U15L2251",
-      "date": "2026-12-19",
-      "startTime": "2026-12-20T00:00:00.000Z",
-      "groupId": 6980,
-      "groupName": "Flight 5",
-      "homeTeamId": 177810,
-      "homeTeamName": "NORTH SHORE WINTER CLUB MHA (1) U15 A2 TIER 2",
-      "awayTeamId": 221439,
-      "awayTeamName": "WCAHA 14UA (PCAHA U15 A1)",
-      "homeScore": null,
-      "awayScore": null,
-      "decidedBy": null,
-      "status": "postponed",
-      "arena": "North Shore Winter Club Main Rink"
-    },
-    {
       "id": 1024717,
       "number": "U15L2254",
       "date": "2026-12-19",
@@ -28892,6 +28875,23 @@
       "decidedBy": null,
       "status": "scheduled",
       "arena": "Sno-King Ice Arena Snoqualmie"
+    },
+    {
+      "id": 1024718,
+      "number": "U15L2251",
+      "date": "2026-12-04",
+      "startTime": "2026-12-05T03:30:00.000Z",
+      "groupId": 6980,
+      "groupName": "Flight 5",
+      "homeTeamId": 177810,
+      "homeTeamName": "NORTH SHORE WINTER CLUB MHA (1) U15 A2 TIER 2",
+      "awayTeamId": 221439,
+      "awayTeamName": "WCAHA 14UA (PCAHA U15 A1)",
+      "homeScore": null,
+      "awayScore": null,
+      "decidedBy": null,
+      "status": "scheduled",
+      "arena": "North Shore Winter Club Main Rink"
     },
     {
       "id": 1024333,

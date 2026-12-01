@@ -10198,6 +10198,23 @@
       "arena": "Planet Ice Maple Ridge 2"
     },
     {
+      "id": 968703,
+      "number": "U11L5074",
+      "date": "2027-01-17",
+      "startTime": "2027-01-17T17:45:00.000Z",
+      "groupId": null,
+      "groupName": null,
+      "homeTeamId": 177675,
+      "homeTeamName": "PORT COQUITLAM MHA U11 C4",
+      "awayTeamId": 177742,
+      "awayTeamName": "PORT COQUITLAM MHA U11 C2",
+      "homeScore": null,
+      "awayScore": null,
+      "decidedBy": null,
+      "status": "scheduled",
+      "arena": "Port Coquitlam Community Centre Arena 1 - Jon Baillie"
+    },
+    {
       "id": 968677,
       "number": "U11L5105",
       "date": "2027-01-17",
@@ -10808,23 +10825,6 @@
       "decidedBy": null,
       "status": "scheduled",
       "arena": "Pitt Meadows Arena Complex Chrysler Gold"
-    },
-    {
-      "id": 968703,
-      "number": "U11L5074",
-      "date": "2026-12-06",
-      "startTime": "2026-12-06T17:45:00.000Z",
-      "groupId": null,
-      "groupName": null,
-      "homeTeamId": 177675,
-      "homeTeamName": "PORT COQUITLAM MHA U11 C4",
-      "awayTeamId": 177742,
-      "awayTeamName": "PORT COQUITLAM MHA U11 C2",
-      "homeScore": null,
-      "awayScore": null,
-      "decidedBy": null,
-      "status": "scheduled",
-      "arena": "Port Coquitlam Community Centre Arena 1 - Jon Baillie"
     },
     {
       "id": 968710,
@@ -21521,7 +21521,7 @@
       "homeScore": null,
       "awayScore": null,
       "decidedBy": null,
-      "status": "awaiting",
+      "status": "postponed",
       "arena": "Scotia Barn Rink 3"
     },
     {
@@ -22651,23 +22651,6 @@
   ],
   "202704": [
     {
-      "id": 1023282,
-      "number": "U11L1629",
-      "date": "2026-12-20",
-      "startTime": "2026-12-21T01:30:00.000Z",
-      "groupId": 6986,
-      "groupName": "FVC Flight 4",
-      "homeTeamId": 178265,
-      "homeTeamName": "SOUTH DELTA MHA U11 A3 STORM",
-      "awayTeamId": 178267,
-      "awayTeamName": "RIDGE MEADOWS MHA U11 A4-RED",
-      "homeScore": null,
-      "awayScore": null,
-      "decidedBy": null,
-      "status": "scheduled",
-      "arena": "Tilbury Ice"
-    },
-    {
       "id": 1023171,
       "number": "U11L2223",
       "date": "2026-12-20",
@@ -23227,6 +23210,23 @@
       "decidedBy": null,
       "status": "scheduled",
       "arena": "The Arenas at LEC 1"
+    },
+    {
+      "id": 1023282,
+      "number": "U11L1629",
+      "date": "2026-12-13",
+      "startTime": "2026-12-14T01:30:00.000Z",
+      "groupId": 6986,
+      "groupName": "FVC Flight 4",
+      "homeTeamId": 178265,
+      "homeTeamName": "SOUTH DELTA MHA U11 A3 STORM",
+      "awayTeamId": 178267,
+      "awayTeamName": "RIDGE MEADOWS MHA U11 A4-RED",
+      "homeScore": null,
+      "awayScore": null,
+      "decidedBy": null,
+      "status": "scheduled",
+      "arena": "Tilbury Ice"
     },
     {
       "id": 1023134,
@@ -24623,6 +24623,23 @@
       "arena": "Brennan Park Arena"
     },
     {
+      "id": 1023241,
+      "number": "U11L2823",
+      "date": "2026-12-03",
+      "startTime": "2026-12-04T01:00:00.000Z",
+      "groupId": 6992,
+      "groupName": "GVC Flight 3",
+      "homeTeamId": 178278,
+      "homeTeamName": "NORTH SHORE WINTER CLUB MHA U11 A4",
+      "awayTeamId": 178291,
+      "awayTeamName": "BURNABY WINTER CLUB U11 A3",
+      "homeScore": null,
+      "awayScore": null,
+      "decidedBy": null,
+      "status": "scheduled",
+      "arena": "North Shore Winter Club Main Rink"
+    },
+    {
       "id": 1023283,
       "number": "U11L1627",
       "date": "2026-12-03",
@@ -24638,23 +24655,6 @@
       "decidedBy": null,
       "status": "scheduled",
       "arena": "Langley Sportsplex 2"
-    },
-    {
-      "id": 1023241,
-      "number": "U11L2823",
-      "date": "2026-12-03",
-      "startTime": "2026-12-03T13:00:00.000Z",
-      "groupId": 6992,
-      "groupName": "GVC Flight 3",
-      "homeTeamId": 178278,
-      "homeTeamName": "NORTH SHORE WINTER CLUB MHA U11 A4",
-      "awayTeamId": 178291,
-      "awayTeamName": "BURNABY WINTER CLUB U11 A3",
-      "homeScore": null,
-      "awayScore": null,
-      "decidedBy": null,
-      "status": "scheduled",
-      "arena": "North Shore Winter Club Main Rink"
     },
     {
       "id": 1023209,

@@ -1191,23 +1191,6 @@
       "arena": "Tilbury Ice"
     },
     {
-      "id": 1032129,
-      "number": "U9L6637",
-      "date": "2027-02-14",
-      "startTime": "2027-02-14T18:15:00.000Z",
-      "groupId": 7014,
-      "groupName": "Minor",
-      "homeTeamId": 177975,
-      "homeTeamName": "LANGLEY MHA U9 C10",
-      "awayTeamId": 178024,
-      "awayTeamName": "SOUTH DELTA MHA U9 C8",
-      "homeScore": null,
-      "awayScore": null,
-      "decidedBy": null,
-      "status": "postponed",
-      "arena": "The Arenas at LEC 2"
-    },
-    {
       "id": 1032130,
       "number": "U9L6638",
       "date": "2027-02-14",
@@ -1405,23 +1388,6 @@
       "homeTeamName": "LANGLEY MHA U9 C13",
       "awayTeamId": 178065,
       "awayTeamName": "NORTH DELTA MHA U9 C1 Major",
-      "homeScore": null,
-      "awayScore": null,
-      "decidedBy": null,
-      "status": "postponed",
-      "arena": "The Arenas at LEC 3"
-    },
-    {
-      "id": 1032016,
-      "number": "U9L6067",
-      "date": "2027-02-13",
-      "startTime": "2027-02-13T15:15:00.000Z",
-      "groupId": 7015,
-      "groupName": "Major",
-      "homeTeamId": 177959,
-      "homeTeamName": "LANGLEY MHA U9 C11",
-      "awayTeamId": 227556,
-      "awayTeamName": "LANGLEY MHA U9 C15",
       "homeScore": null,
       "awayScore": null,
       "decidedBy": null,
@@ -2449,6 +2415,23 @@
       "arena": "Canlan Ice Sports Langley Twin Rinks 2"
     },
     {
+      "id": 1032016,
+      "number": "U9L6067",
+      "date": "2027-01-23",
+      "startTime": "2027-01-23T23:45:00.000Z",
+      "groupId": 7015,
+      "groupName": "Major",
+      "homeTeamId": 177959,
+      "homeTeamName": "LANGLEY MHA U9 C11",
+      "awayTeamId": 227556,
+      "awayTeamName": "LANGLEY MHA U9 C15",
+      "homeScore": null,
+      "awayScore": null,
+      "decidedBy": null,
+      "status": "scheduled",
+      "arena": "Langley Sportsplex 1"
+    },
+    {
       "id": 1032181,
       "number": "U9L6588",
       "date": "2027-01-23",
@@ -2940,23 +2923,6 @@
       "decidedBy": null,
       "status": "scheduled",
       "arena": "Tilbury Ice"
-    },
-    {
-      "id": 1032195,
-      "number": "U9L6573",
-      "date": "2027-01-16",
-      "startTime": "2027-01-16T22:15:00.000Z",
-      "groupId": 7014,
-      "groupName": "Minor",
-      "homeTeamId": 178061,
-      "homeTeamName": "NORTH DELTA MHA U9 C3 Minor",
-      "awayTeamId": 178025,
-      "awayTeamName": "SOUTH DELTA MHA U9 C9",
-      "homeScore": null,
-      "awayScore": null,
-      "decidedBy": null,
-      "status": "scheduled",
-      "arena": "North Delta Recreation Centre Main Rink (NDRC)"
     },
     {
       "id": 1032194,
@@ -3860,6 +3826,23 @@
       "arena": "Sungod Recreation Centre"
     },
     {
+      "id": 1032195,
+      "number": "U9L6573",
+      "date": "2026-12-13",
+      "startTime": "2026-12-13T23:45:00.000Z",
+      "groupId": 7014,
+      "groupName": "Minor",
+      "homeTeamId": 178061,
+      "homeTeamName": "NORTH DELTA MHA U9 C3 Minor",
+      "awayTeamId": 178025,
+      "awayTeamName": "SOUTH DELTA MHA U9 C9",
+      "homeScore": null,
+      "awayScore": null,
+      "decidedBy": null,
+      "status": "scheduled",
+      "arena": "North Delta Recreation Centre Main Rink (NDRC)"
+    },
+    {
       "id": 1032224,
       "number": "U9L6544",
       "date": "2026-12-13",
@@ -4215,6 +4198,23 @@
       "decidedBy": null,
       "status": "scheduled",
       "arena": "Tilbury Ice"
+    },
+    {
+      "id": 1032129,
+      "number": "U9L6637",
+      "date": "2026-12-12",
+      "startTime": "2026-12-12T19:30:00.000Z",
+      "groupId": 7014,
+      "groupName": "Minor",
+      "homeTeamId": 177975,
+      "homeTeamName": "LANGLEY MHA U9 C10",
+      "awayTeamId": 178024,
+      "awayTeamName": "SOUTH DELTA MHA U9 C8",
+      "homeScore": null,
+      "awayScore": null,
+      "decidedBy": null,
+      "status": "scheduled",
+      "arena": "Langley Sportsplex 1"
     },
     {
       "id": 1032141,
@@ -10056,23 +10056,6 @@
       "arena": "Poirier Sport & Leisure Complex 1"
     },
     {
-      "id": 1042440,
-      "number": "U9L5043",
-      "date": "2027-02-14",
-      "startTime": "2027-02-14T15:45:00.000Z",
-      "groupId": 7023,
-      "groupName": "Major",
-      "homeTeamId": 178043,
-      "homeTeamName": "RIDGE MEADOWS MHA U9 C2",
-      "awayTeamId": 178038,
-      "awayTeamName": "RIDGE MEADOWS MHA U9 C4",
-      "homeScore": null,
-      "awayScore": null,
-      "decidedBy": null,
-      "status": "scheduled",
-      "arena": "Pitt Meadows Arena Complex Chrysler Gold"
-    },
-    {
       "id": 1042521,
       "number": "U9L5375",
       "date": "2027-02-14",
@@ -10345,6 +10328,23 @@
       "arena": "Pitt Meadows Arena Complex Jeep Blue"
     },
     {
+      "id": 1042440,
+      "number": "U9L5043",
+      "date": "2027-02-06",
+      "startTime": "2027-02-07T00:30:00.000Z",
+      "groupId": 7023,
+      "groupName": "Major",
+      "homeTeamId": 178043,
+      "homeTeamName": "RIDGE MEADOWS MHA U9 C2",
+      "awayTeamId": 178038,
+      "awayTeamName": "RIDGE MEADOWS MHA U9 C4",
+      "homeScore": null,
+      "awayScore": null,
+      "decidedBy": null,
+      "status": "scheduled",
+      "arena": "Pitt Meadows Arena Complex Ram Red"
+    },
+    {
       "id": 1042531,
       "number": "U9L5364",
       "date": "2027-02-06",
@@ -10428,23 +10428,6 @@
       "decidedBy": null,
       "status": "scheduled",
       "arena": "Port Coquitlam Community Centre Arena 1 - Jon Baillie"
-    },
-    {
-      "id": 1042453,
-      "number": "U9L5036",
-      "date": "2027-01-31",
-      "startTime": "2027-01-31T22:15:00.000Z",
-      "groupId": 7023,
-      "groupName": "Major",
-      "homeTeamId": 178045,
-      "homeTeamName": "PORT MOODY AHA U9 C1",
-      "awayTeamId": 178082,
-      "awayTeamName": "COQUITLAM MHA U9 C2",
-      "homeScore": null,
-      "awayScore": null,
-      "decidedBy": null,
-      "status": "scheduled",
-      "arena": "Port Moody Recreation Complex 1"
     },
     {
       "id": 1042536,
@@ -11501,23 +11484,6 @@
       "arena": "Port Coquitlam Community Centre Arena 2"
     },
     {
-      "id": 1042489,
-      "number": "U9L5322",
-      "date": "2027-01-03",
-      "startTime": "2027-01-03T17:15:00.000Z",
-      "groupId": 7022,
-      "groupName": "Minor",
-      "homeTeamId": 178046,
-      "homeTeamName": "PORT MOODY AHA U9 C3",
-      "awayTeamId": 177935,
-      "awayTeamName": "COQUITLAM MHA U9 C10",
-      "homeScore": null,
-      "awayScore": null,
-      "decidedBy": null,
-      "status": "scheduled",
-      "arena": "Port Moody Recreation Complex 2"
-    },
-    {
       "id": 1044337,
       "number": "U9L5061",
       "date": "2027-01-03",
@@ -11671,6 +11637,40 @@
       "arena": "Port Coquitlam Community Centre Arena 1 - Jon Baillie"
     },
     {
+      "id": 1042465,
+      "number": "U9L5303",
+      "date": "2026-12-18",
+      "startTime": "2026-12-19T01:15:00.000Z",
+      "groupId": 7022,
+      "groupName": "Minor",
+      "homeTeamId": 178032,
+      "homeTeamName": "RIDGE MEADOWS MHA U9 C9",
+      "awayTeamId": 177935,
+      "awayTeamName": "COQUITLAM MHA U9 C10",
+      "homeScore": null,
+      "awayScore": null,
+      "decidedBy": null,
+      "status": "scheduled",
+      "arena": "Pitt Meadows Arena Complex Chrysler Gold"
+    },
+    {
+      "id": 1042453,
+      "number": "U9L5036",
+      "date": "2026-12-13",
+      "startTime": "2026-12-13T22:15:00.000Z",
+      "groupId": 7023,
+      "groupName": "Major",
+      "homeTeamId": 178045,
+      "homeTeamName": "PORT MOODY AHA U9 C1",
+      "awayTeamId": 178082,
+      "awayTeamName": "COQUITLAM MHA U9 C2",
+      "homeScore": null,
+      "awayScore": null,
+      "decidedBy": null,
+      "status": "scheduled",
+      "arena": "Port Moody Recreation Complex 1"
+    },
+    {
       "id": 1042473,
       "number": "U9L5315",
       "date": "2026-12-13",
@@ -11754,6 +11754,23 @@
       "decidedBy": null,
       "status": "scheduled",
       "arena": "Port Coquitlam Community Centre Arena 2"
+    },
+    {
+      "id": 1042489,
+      "number": "U9L5322",
+      "date": "2026-12-13",
+      "startTime": "2026-12-13T17:15:00.000Z",
+      "groupId": 7022,
+      "groupName": "Minor",
+      "homeTeamId": 178046,
+      "homeTeamName": "PORT MOODY AHA U9 C3",
+      "awayTeamId": 177935,
+      "awayTeamName": "COQUITLAM MHA U9 C10",
+      "homeScore": null,
+      "awayScore": null,
+      "decidedBy": null,
+      "status": "scheduled",
+      "arena": "Port Moody Recreation Complex 2"
     },
     {
       "id": 1042421,
@@ -12060,23 +12077,6 @@
       "decidedBy": null,
       "status": "scheduled",
       "arena": "Pitt Meadows Arena Complex Chrysler Gold"
-    },
-    {
-      "id": 1042465,
-      "number": "U9L5303",
-      "date": "2026-12-06",
-      "startTime": "2026-12-06T14:15:00.000Z",
-      "groupId": 7022,
-      "groupName": "Minor",
-      "homeTeamId": 178032,
-      "homeTeamName": "RIDGE MEADOWS MHA U9 C9",
-      "awayTeamId": 177935,
-      "awayTeamName": "COQUITLAM MHA U9 C10",
-      "homeScore": null,
-      "awayScore": null,
-      "decidedBy": null,
-      "status": "scheduled",
-      "arena": "Pitt Meadows Arena Complex Jeep Blue"
     },
     {
       "id": 1044341,

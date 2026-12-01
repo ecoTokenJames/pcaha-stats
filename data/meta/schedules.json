@@ -411,7 +411,7 @@
     "categoryName": "U11 AA",
     "scheduleType": "Tournament",
     "startDate": "2026-12-27",
-    "endDate": "2026-12-31"
+    "endDate": "2026-12-30"
   },
   {
     "id": 199299,
@@ -852,7 +852,7 @@
     "categoryName": "U13 AAA",
     "scheduleType": "Tournament",
     "startDate": "2026-12-27",
-    "endDate": "2026-12-31"
+    "endDate": "2026-12-30"
   },
   {
     "id": 203840,
@@ -861,7 +861,7 @@
     "categoryName": "U13 AA",
     "scheduleType": "Tournament",
     "startDate": "2026-12-27",
-    "endDate": "2026-12-31"
+    "endDate": "2026-12-30"
   },
   {
     "id": 203839,
@@ -870,7 +870,7 @@
     "categoryName": "U13 AA",
     "scheduleType": "Tournament",
     "startDate": "2026-12-27",
-    "endDate": "2026-12-31"
+    "endDate": "2026-12-30"
   },
   {
     "id": 203667,
@@ -1251,15 +1251,6 @@
     "endDate": "2026-11-22"
   },
   {
-    "id": 203837,
-    "name": "PAT QUINN CLASSIC - U15",
-    "divisionName": "U15",
-    "categoryName": "U15 AAA",
-    "scheduleType": "Tournament",
-    "startDate": "2026-12-27",
-    "endDate": "2026-12-31"
-  },
-  {
     "id": 203668,
     "name": "Winter Classic - U15",
     "divisionName": "U15",
@@ -1267,6 +1258,15 @@
     "scheduleType": "Tournament",
     "startDate": "2026-12-27",
     "endDate": "2026-12-30"
+  },
+  {
+    "id": 203837,
+    "name": "PAT QUINN CLASSIC - U15",
+    "divisionName": "U15",
+    "categoryName": "U15 AAA",
+    "scheduleType": "Tournament",
+    "startDate": "2026-12-28",
+    "endDate": "2026-12-31"
   },
   {
     "id": 199306,
@@ -1346,7 +1346,7 @@
     "divisionName": "U17",
     "categoryName": "U17 AAA",
     "scheduleType": "Tournament",
-    "startDate": "2026-12-27",
+    "startDate": "2026-12-28",
     "endDate": "2026-12-31"
   },
   {
@@ -1355,7 +1355,7 @@
     "divisionName": "U17",
     "categoryName": "U17 AA",
     "scheduleType": "Tournament",
-    "startDate": "2026-12-27",
+    "startDate": "2026-12-28",
     "endDate": "2026-12-31"
   },
   {

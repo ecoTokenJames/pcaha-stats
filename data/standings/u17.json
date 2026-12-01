@@ -24,8 +24,8 @@
         "diff": 24,
         "gfPerGame": 3.95,
         "gaPerGame": 2.75,
-        "pim": 297,
-        "pimPerGame": 14.85,
+        "pim": 282,
+        "pimPerGame": 14.1,
         "sportsmanshipPoints": null,
         "groupName": null,
         "groupId": null
@@ -200,8 +200,8 @@
         "diff": -17,
         "gfPerGame": 3.05,
         "gaPerGame": 3.9,
-        "pim": 411,
-        "pimPerGame": 20.55,
+        "pim": 413,
+        "pimPerGame": 20.65,
         "sportsmanshipPoints": null,
         "groupName": null,
         "groupId": null
